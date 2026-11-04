@@ -1,0 +1,71 @@
+{
+  "id": "AirGeoMX-O3-2024-principal32-NN-IDWp2-ejecucion-v1",
+  "estado": "fijada_antes_de_predicciones_y_errores_2024",
+  "fecha_utc": "2026-11-04T05:00:55.247184+00:00",
+  "configuracion_2023_firma": "1524e7cf088fced9b0e029051594e13fb21ea435e0816cc845d11c0789b8f8fb",
+  "congelacion_sha256": "f98ee9d3f542e169ec1f68bfb0f9fbceea6342457b1075bf04f014cbb5863429",
+  "base_sha256": "68d3e8ba7dc890f77463bfc65a4c998958ecd1a253b6cdd66a6494a7e4e8220f",
+  "base_manifiesto_sha256": "2d2a9aef1dea42419f4e99a85adaf7ab51d1f4ea7c98354f9f4f0fea9b131330",
+  "adaptador_sha256": "a0fd370d76a7d2f2ed4baa37e36e144332ac6c4eb7f8fc6e988c580e1cac355c",
+  "modelo_original": {
+    "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/modelos.py",
+    "sha256": "e2766ef196cb616072a32bcf1fbba7898b1de4f16c30467a314fa92e489bd55c"
+  },
+  "geometria_original": {
+    "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reproducir_geometria.py",
+    "sha256": "e6eece22fff509d9c5a7f8db5d0a40175befab06fb44b449c14be4571894e160"
+  },
+  "estaciones_uid": [
+    "SINAICA:119:240",
+    "SINAICA:119:242",
+    "SINAICA:119:243",
+    "SINAICA:119:244",
+    "SINAICA:119:245",
+    "SINAICA:119:246",
+    "SINAICA:119:248",
+    "SINAICA:119:250",
+    "SINAICA:119:251",
+    "SINAICA:119:252",
+    "SINAICA:119:253",
+    "SINAICA:119:254",
+    "SINAICA:119:256",
+    "SINAICA:119:258",
+    "SINAICA:119:259",
+    "SINAICA:119:260",
+    "SINAICA:119:263",
+    "SINAICA:119:265",
+    "SINAICA:119:266",
+    "SINAICA:119:267",
+    "SINAICA:119:268",
+    "SINAICA:119:270",
+    "SINAICA:119:271",
+    "SINAICA:119:302",
+    "SINAICA:119:432",
+    "SINAICA:58:442",
+    "SINAICA:52:83",
+    "SINAICA:56:87",
+    "SINAICA:60:96",
+    "SINAICA:119:257",
+    "SINAICA:119:301",
+    "SINAICA:119:241"
+  ],
+  "modelos": [
+    "NN",
+    "IDW_p2"
+  ],
+  "k": 5,
+  "p": 2,
+  "soporte": "interior estricto de envolvente convexa; no ampliar vecindario; sin radio maximo",
+  "referencia": "consultar disponibilidad despues de fijar seleccion y emision; magnitud solo para error",
+  "temporal": {
+    "clave": [
+      "fecha_publicada",
+      "hora_publicada"
+    ],
+    "hora_00": "incluida_sin_desplazar",
+    "reloj_comun": "supuesto_no_verificado",
+    "utc": "sin_conversion",
+    "comparaciones_entre_redes": "condicionadas_a_igualdad_de_intervalo_fisico_y_huso; no_verificados"
+  },
+  "condicion": "cinco_estaciones_sin_etiquetas_recuperadas_en_dos_rutas; no_equivale_a_nulo_publicado"
+}

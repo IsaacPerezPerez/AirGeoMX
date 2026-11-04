@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AirGeoMX · O₃ anual 2023</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="brand-mark">AG</span><strong>AirGeoMX</strong><span class="top-sep">/</span><span>O₃ histórico · 2023</span></div>
+    <span class="local-badge">● &nbsp; Datos locales · sin teselas</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div><div class="eyebrow">ZMVM · 2023 COMPLETO</div><h1>Explora una hora histórica y su soporte.</h1>
+      <p>84 demarcaciones y 32 estaciones de la red principal. Cada estimación corresponde sólo a la coordenada elegida; una hora publicada puede no tener soporte para estimar.</p></div>
+      <div class="intro-stat"><strong>5</strong><span>donantes disponibles<br>más cercanos</span></div>
+    </section>
+    <nav class="tabs" aria-label="Secciones">
+      <button id="tab-map" class="active" type="button">Mapa y estimación</button>
+      <button id="tab-support" type="button">Soporte territorial</button>
+      <button id="tab-metrics" type="button">Evaluación anual</button>
+    </nav>
+    <section id="map-section" class="workspace">
+      <aside class="controls panel">
+        <div class="section-head"><span class="step">01</span><h2>Configura la consulta</h2></div>
+        <fieldset class="mode-picker"><legend>Modo</legend>
+          <label><input type="radio" name="mode" value="consulta" checked><span><strong>Consulta de un punto</strong><small>Estimación exploratoria</small></span></label>
+          <label><input type="radio" name="mode" value="evaluacion"><span><strong>Estación retenida</strong><small>Comparar con observación</small></span></label>
+        </fieldset>
+        <div class="date-row"><label>Fecha publicada<input id="date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-15"></label>
+          <label>Hora publicada<select id="hour"></select></label></div>
+        <p id="availability" class="availability" aria-live="polite">Cargando disponibilidad…</p>
+        <div id="point-controls">
+          <label>Demarcación para resaltar<select id="municipality"><option value="">Todas las demarcaciones</option></select></label>
+          <div class="field-note">Elige una demarcación y haz clic dentro de ella. La selección no asigna una concentración a todo su polígono.</div>
+          <div class="coordinate-row"><label>Latitud<input id="lat" type="number" step="any" value="19.400000000"></label>
+            <label>Longitud<input id="lon" type="number" step="any" value="-99.120000000"></label></div>
+          <button class="primary" id="estimate" type="button">Estimar en este punto <span>→</span></button>
+        </div>
+        <div id="station-controls" hidden><label>Estación objetivo retenida<select id="target"></select></label>
+          <div class="field-note">La identidad del objetivo se excluye antes de ordenar donantes (estaciones utilizadas). La observación se usa sólo después de estimar.</div>
+          <button class="primary" id="evaluate" type="button">Evaluar estación <span>→</span></button></div>
+        <div class="rule-box"><strong>Regla anual fijada</strong><p>k=5 · NN e IDW p=2 · interior estricto de la envolvente de las cinco estaciones utilizadas. El soporte geométrico permite emitir; no garantiza precisión.</p></div>
+      </aside>
+      <div class="main-column">
+        <section class="map-panel panel"><div class="section-head"><span class="step">02</span><h2>Territorio y estaciones</h2><span id="map-coords" class="map-coords"></span></div>
+          <div class="map-wrap"><canvas id="map" aria-label="Mapa interactivo de la ZMVM; haz clic para elegir un punto"></canvas>
+            <div id="map-tooltip" class="map-tooltip" hidden></div>
+            <div class="map-tools"><button id="zoom-in" type="button" title="Acercar">+</button><button id="zoom-out" type="button" title="Alejar">−</button></div>
+            <div class="map-hint">Clic: elegir punto · Rueda: zoom · Arrastrar: desplazar</div>
+          </div><div class="view-actions"><button id="reset-view" type="button">Ver toda la ZMVM</button><button id="center-point" type="button">Centrar en el punto consultado</button></div><div class="legend"><span><i class="legend-area"></i> 84 demarcaciones</span><span><i class="legend-station"></i> Estación con dato</span><span><i class="legend-missing"></i> Estación sin dato</span><span><i class="legend-donor"></i> Donante seleccionado</span><span><i class="legend-external"></i> Anillo: estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Envolvente de cinco donantes</span></div>
+        </section>
+        <section class="results panel" id="results"><div class="section-head"><span class="step">03</span><h2>Resultado en la coordenada</h2></div><p class="placeholder">Selecciona fecha, hora y punto para ver mediciones y soporte.</p></section>
+      </div>
+    </section>
+    <section id="support-section" class="panel support-section" hidden>
+      <div class="section-head"><span class="step">04</span><h2>Soporte geométrico en la malla</h2></div>
+      <p class="support-explain">Hay soporte en una hora cuando cinco estaciones con medición numérica permiten situar el punto estrictamente dentro de su envolvente. Si faltan donantes o el punto queda en el borde o fuera, NN e IDW se abstienen. Algunas demarcaciones se ven en el mapa territorial aunque sus puntos de malla todavía no permitan estimar con esta red.</p>
+      <div class="support-controls"><label>Periodo del resumen <select id="support-period"><option value="2023">Año 2023</option></select></label><span id="support-denominator" aria-live="polite">Cargando soporte…</span></div>
+      <p class="support-warning">Cada círculo es una de las 2 321 posiciones de la malla. El porcentaje indica etiquetas horarias con soporte en ese punto y periodo; no representa superficie municipal, concentración, precisión, riesgo sanitario ni incertidumbre estadística.</p>
+      <div class="support-map-wrap"><canvas id="support-map" aria-label="Puntos de la malla coloreados por frecuencia de soporte geométrico; seleccione un punto por identificador para leer su valor"></canvas><div id="support-tooltip" class="map-tooltip" hidden></div></div>
+      <div class="support-legend" aria-label="Leyenda del porcentaje de etiquetas con soporte"><span><i class="support-color support-zero"></i> 0 %</span><span><i class="support-color support-low"></i> Más de 0 a 25 %</span><span><i class="support-color support-midlow"></i> Más de 25 a 50 %</span><span><i class="support-color support-midhigh"></i> Más de 50 a 75 %</span><span><i class="support-color support-high"></i> Más de 75 a 100 %</span></div>
+      <p id="support-bins" class="support-bins" aria-live="polite"></p>
+      <div class="support-point-controls"><label>Buscar punto de malla por ID <input id="support-point-id" type="text" pattern="P[0-9]{5}" placeholder="P00000" maxlength="6"></label><button id="support-find" type="button">Ver punto</button><button id="support-consult" type="button" disabled>Consultar esta coordenada en la hora elegida</button></div>
+      <p id="support-detail" class="support-detail" aria-live="polite">Seleccione un círculo o escriba un ID de punto.</p>
+      <p class="support-warning">Este resumen mensual o anual no sustituye la consulta horaria: un punto con soporte frecuente puede carecer de él en la fecha y hora elegidas.</p>
+    </section>
+    <section id="metrics-section" class="panel metrics-section" hidden>
+      <div class="section-head"><span class="step">05</span><h2>Evaluación anual conservada</h2></div>
+      <p class="metrics-note">Errores en estaciones retenidas, en ppm. No son incertidumbre garantizada del punto consultado. El 1–14 de julio es antecedente inspeccionado; el resto del año se muestra por separado. El año completo no es una prueba totalmente independiente.</p>
+      <div id="metrics-content"></div>
+    </section>
+    <footer>Base O₃ 2023 verificada · red principal anual de 32 estaciones · etiquetas de fecha y hora publicadas, incluida 00:00, sin conversión UTC. La equivalencia del intervalo físico y reloj entre redes y fuentes sigue sin verificarse. La delimitación territorial actual y coordenadas de ficha no certifican su vigencia en 2023.</footer>
+  </main>
+</body>
+</html>

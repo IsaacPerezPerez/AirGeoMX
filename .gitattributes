@@ -1,0 +1,3 @@
+# Los SHA-256 científicos fijados se calculan sobre bytes originales.
+* -text
+*.png binary

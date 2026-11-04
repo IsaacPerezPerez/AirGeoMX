@@ -1,0 +1,61 @@
+# Entornos y caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+# Credenciales y configuracion personal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Datos masivos y salidas regenerables; tablas resumidas en resultados/ se conservan
+/data/raw/
+/data/processed/
+/data/local/
+/originales_anuales/
+/procedencia_privada/
+/backups/
+*.zip
+*.7z
+*.rar
+*.sqlite
+*.sqlite3
+*.db
+*.parquet
+*.arrow
+*.feather
+*.tif
+*.tiff
+*.exe
+*.dll
+*.o
+*.obj
+*.log
+# Originales, bases e índices que deben mantenerse sólo en la copia local
+**/originales_*/
+**/muestra_original/
+**/insumos/
+**/bloques/
+**/checkpoints/
+**/base_o3_20*.csv
+**/mediciones_*.sqlite*
+**/predicciones*.csv
+**/valores_O3_*.bin
+**/mascaras_o3_*.bin
+**/estado_local.json
+**/reproduccion_local/
+ZMVM_84_INEGI_2025.geojson
+**/elevaciones_CEM3_*.csv
+**/elevaciones_CEM3_*.json
+**/ejecucion.txt
+# Escritorio
+.DS_Store
+Thumbs.db
+desktop.ini

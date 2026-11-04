@@ -1,0 +1,141 @@
+{
+  "id": "AirGeoMX-O3-2024-plan-anual-v1",
+  "estado": "plan_no_ejecutado",
+  "configuracion_preconsulta_sha256": "f98ee9d3f542e169ec1f68bfb0f9fbceea6342457b1075bf04f014cbb5863429",
+  "estaciones_uid": [
+    "SINAICA:119:240",
+    "SINAICA:119:242",
+    "SINAICA:119:243",
+    "SINAICA:119:244",
+    "SINAICA:119:245",
+    "SINAICA:119:246",
+    "SINAICA:119:248",
+    "SINAICA:119:250",
+    "SINAICA:119:251",
+    "SINAICA:119:252",
+    "SINAICA:119:253",
+    "SINAICA:119:254",
+    "SINAICA:119:256",
+    "SINAICA:119:258",
+    "SINAICA:119:259",
+    "SINAICA:119:260",
+    "SINAICA:119:263",
+    "SINAICA:119:265",
+    "SINAICA:119:266",
+    "SINAICA:119:267",
+    "SINAICA:119:268",
+    "SINAICA:119:270",
+    "SINAICA:119:271",
+    "SINAICA:119:302",
+    "SINAICA:119:432",
+    "SINAICA:58:442",
+    "SINAICA:52:83",
+    "SINAICA:56:87",
+    "SINAICA:60:96",
+    "SINAICA:119:257",
+    "SINAICA:119:301",
+    "SINAICA:119:241"
+  ],
+  "adquisicion": "32 originales estacion-anio separados, fuente 2023 fijada por UID; comprobar compatibilidad por fuente antes de normalizar",
+  "bloques_mensuales": [
+    {
+      "bloque": "2024-01",
+      "inicio": "2024-01-01",
+      "fin": "2024-01-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-02",
+      "inicio": "2024-02-01",
+      "fin": "2024-02-29",
+      "etiquetas_por_estacion": 696,
+      "casos_objetivo_etiqueta_previstos": 22272,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-03",
+      "inicio": "2024-03-01",
+      "fin": "2024-03-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-04",
+      "inicio": "2024-04-01",
+      "fin": "2024-04-30",
+      "etiquetas_por_estacion": 720,
+      "casos_objetivo_etiqueta_previstos": 23040,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-05",
+      "inicio": "2024-05-01",
+      "fin": "2024-05-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-06",
+      "inicio": "2024-06-01",
+      "fin": "2024-06-30",
+      "etiquetas_por_estacion": 720,
+      "casos_objetivo_etiqueta_previstos": 23040,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-07",
+      "inicio": "2024-07-01",
+      "fin": "2024-07-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-08",
+      "inicio": "2024-08-01",
+      "fin": "2024-08-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-09",
+      "inicio": "2024-09-01",
+      "fin": "2024-09-30",
+      "etiquetas_por_estacion": 720,
+      "casos_objetivo_etiqueta_previstos": 23040,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-10",
+      "inicio": "2024-10-01",
+      "fin": "2024-10-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-11",
+      "inicio": "2024-11-01",
+      "fin": "2024-11-30",
+      "etiquetas_por_estacion": 720,
+      "casos_objetivo_etiqueta_previstos": 23040,
+      "estado": "no_adquirido_no_evaluado"
+    },
+    {
+      "bloque": "2024-12",
+      "inicio": "2024-12-01",
+      "fin": "2024-12-31",
+      "etiquetas_por_estacion": 744,
+      "casos_objetivo_etiqueta_previstos": 23808,
+      "estado": "no_adquirido_no_evaluado"
+    }
+  ],
+  "total_etiquetas_por_estacion": 8784,
+  "total_casos_objetivo_etiqueta": 281088,
+  "sin_sustitucion": true
+}

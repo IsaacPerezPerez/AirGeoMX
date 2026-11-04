@@ -1,0 +1,12 @@
+{
+  "id": "AirGeoMX-O3-2023-Ridge-desnivel-LOSO-ejecucion-v2",
+  "fecha": "2026-11-03",
+  "protocolo": "viabilidad_ridge_desnivel_2023_v2/PROTOCOLO_V2.md",
+  "configuracion_v2": "viabilidad_ridge_desnivel_2023_v2/configuracion_fijada.json",
+  "estado": "sin_cambios_de_reglas; hashes_de_codigo_e_insumos_antes_de_errores",
+  "objetivo": "evaluacion_espacial_de_desarrollo_2023",
+  "variables": ["O3", "z_CEM3"],
+  "salidas": ["interior_principal", "exterior_experimental_separado"],
+  "sin_descargas_de_variables": true,
+  "sin_cambios_app_zmvm_anual": true
+}

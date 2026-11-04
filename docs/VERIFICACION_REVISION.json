@@ -1,0 +1,16 @@
+{
+  "zip_sha256": "e8f14afbeb6afcea27cc1c7b1c916d734f552d2ff469ad99abd2cfb84299ee01",
+  "miembros_verificados": 56,
+  "metricas_2023_reagregadas": {
+    "NN": {
+      "n": 89711,
+      "estaciones": 23,
+      "MAE_ppm": 0.006460233416191994
+    },
+    "IDW_p2": {
+      "n": 89711,
+      "estaciones": 23,
+      "MAE_ppm": 0.005246882733070537
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "AirGeoMX-O3-temporal-2024-preconsulta-v1",
+  "fecha_congelacion_utc": "2026-11-04T04:45:02.379904+00:00",
+  "estado": "fijada_antes_de_consultar_concentraciones_2024",
+  "periodo_candidato": "2024-01-01/2024-12-31",
+  "configuracion_2023_archivo": "configuracion_2023_congelada.json",
+  "configuracion_2023_sha256_archivo": "44c3b3d654dded07702b834997c360e9073a1e7430f3f5256dbd5e08e19d0f27",
+  "configuracion_2023_firma": "1524e7cf088fced9b0e029051594e13fb21ea435e0816cc845d11c0789b8f8fb",
+  "estaciones_uid": [
+    "SINAICA:119:240",
+    "SINAICA:119:242",
+    "SINAICA:119:243",
+    "SINAICA:119:244",
+    "SINAICA:119:245",
+    "SINAICA:119:246",
+    "SINAICA:119:248",
+    "SINAICA:119:250",
+    "SINAICA:119:251",
+    "SINAICA:119:252",
+    "SINAICA:119:253",
+    "SINAICA:119:254",
+    "SINAICA:119:256",
+    "SINAICA:119:258",
+    "SINAICA:119:259",
+    "SINAICA:119:260",
+    "SINAICA:119:263",
+    "SINAICA:119:265",
+    "SINAICA:119:266",
+    "SINAICA:119:267",
+    "SINAICA:119:268",
+    "SINAICA:119:270",
+    "SINAICA:119:271",
+    "SINAICA:119:302",
+    "SINAICA:119:432",
+    "SINAICA:58:442",
+    "SINAICA:52:83",
+    "SINAICA:56:87",
+    "SINAICA:60:96",
+    "SINAICA:119:257",
+    "SINAICA:119:301",
+    "SINAICA:119:241"
+  ],
+  "metodos": [
+    "NN",
+    "IDW_p2"
+  ],
+  "geometria": "interior estricto de envolvente convexa; no ampliar vecindario; sin radio maximo",
+  "parametros": {
+    "k": 5,
+    "p": 2,
+    "distancias_y_empates": "plano equirectangular, distancia completa; empate anclado al minimo restante <=1e-6 m y codigo ascendente; cero <=1e-6 m",
+    "tolerancias": {
+      "borde_m": 0.01,
+      "area_m2": 0.0001,
+      "empate_m": 1e-06,
+      "cero_m": 1e-06
+    }
+  },
+  "faltantes_y_abstencion": {
+    "seleccion": "excluir objetivo por UID antes de disponibilidad y orden; cinco donantes numericos finitos mas cercanos; misma emision para ambos modelos",
+    "soporte": "interior estricto de envolvente convexa; no ampliar vecindario; sin radio maximo",
+    "referencia": "consultar disponibilidad despues de fijar seleccion y emision; magnitud solo para error",
+    "sin_imputacion": true,
+    "sin_sustitucion_estaciones": true
+  },
+  "metricas": {
+    "error": "prediccion menos observacion",
+    "agregacion": "media de metricas por estacion evaluable con peso igual; pooled por observacion separado",
+    "por_estacion": "MAE_RMSE_sesgo",
+    "cobertura": "emisiones_evaluables_emisiones_sin_referencia_abstenciones",
+    "agrupadas": "separadas_de_igual_peso_estacion"
+  },
+  "temporal": {
+    "clave": [
+      "fecha_publicada",
+      "hora_publicada"
+    ],
+    "hora_00": "incluida_sin_desplazar",
+    "reloj_comun": "supuesto_no_verificado",
+    "utc": "sin_conversion",
+    "comparaciones_entre_redes": "condicionadas_a_igualdad_de_intervalo_fisico_y_huso; no_verificados"
+  },
+  "unidad": "ppm",
+  "muestra_predefinida": {
+    "fechas": [
+      "2024-01-15",
+      "2024-02-29",
+      "2024-07-15",
+      "2024-10-15"
+    ],
+    "horas_publicadas": [
+      0,
+      12,
+      23
+    ],
+    "estaciones_uid": [
+      "SINAICA:119:240",
+      "SINAICA:119:242",
+      "SINAICA:119:243",
+      "SINAICA:119:244",
+      "SINAICA:119:245",
+      "SINAICA:119:246",
+      "SINAICA:119:248",
+      "SINAICA:119:250",
+      "SINAICA:119:251",
+      "SINAICA:119:252",
+      "SINAICA:119:253",
+      "SINAICA:119:254",
+      "SINAICA:119:256",
+      "SINAICA:119:258",
+      "SINAICA:119:259",
+      "SINAICA:119:260",
+      "SINAICA:119:263",
+      "SINAICA:119:265",
+      "SINAICA:119:266",
+      "SINAICA:119:267",
+      "SINAICA:119:268",
+      "SINAICA:119:270",
+      "SINAICA:119:271",
+      "SINAICA:119:302",
+      "SINAICA:119:432",
+      "SINAICA:58:442",
+      "SINAICA:52:83",
+      "SINAICA:56:87",
+      "SINAICA:60:96",
+      "SINAICA:119:257",
+      "SINAICA:119:301",
+      "SINAICA:119:241"
+    ],
+    "alcance": "solo comprobar presencia, identidad, formato, unidad y hora; no calcular estimaciones ni errores"
+  },
+  "codigo_2023": {
+    "evaluador": {
+      "ruta": "evaluacion_anual_o3_2023_v1/evaluar.py",
+      "sha256": "fca67cc59b72b3cf2c21434bee9a1b4957f2a73072340ebeda7a0e590d711974"
+    },
+    "modelo_comprobado": {
+      "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/modelos.py",
+      "sha256": "e2766ef196cb616072a32bcf1fbba7898b1de4f16c30467a314fa92e489bd55c"
+    },
+    "geometria_comprobada": {
+      "ruta": "AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reproducir_geometria.py",
+      "sha256": "e6eece22fff509d9c5a7f8db5d0a40175befab06fb44b449c14be4571894e160"
+    }
+  },
+  "sha256_insumos_2023": {
+    "base": "a364a249735edb847d0c23a98d6002d6f667c8c1e7d3ed7d9fd680efbab5e2cd",
+    "decisiones": "f44606308192f9ccaa437c23d15bd68beb711abf4e91c65dcbb4b6b00c78d0a6",
+    "red": "848c3b9b40f9c65f1d4a86a04b1d12066c334062c6d6c2f69add4e42d4d557a8",
+    "reglas": "1db6eaa273852d483d93f64c014fdb5ab65ecc4914a57f3dca668b8f3c8b9737"
+  },
+  "ridge": "experimento_cerrado_excluido"
+}
