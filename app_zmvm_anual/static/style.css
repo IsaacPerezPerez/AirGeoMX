@@ -6,4 +6,21 @@
 .no-eval-list{font-size:14px!important;font-weight:700;color:#5d6571!important;background:#eef0f2;padding:12px;border-radius:7px}.no-eval{background:#f4f5f6;color:#6a747e}
 .metrics-section select{display:block;margin:7px 0 14px;padding:7px 10px;border:1px solid #cbd9da;border-radius:6px;background:white;color:#173b47}.metrics-section label{font-size:12px;font-weight:700;color:#607782}
 .support-section{padding:24px}.support-explain,.support-warning,.support-detail,.support-bins{font-size:13px;line-height:1.55;color:#516d75}.support-explain{max-width:950px}.support-warning{background:#f2f7f5;border-left:3px solid #80aaa1;padding:10px 13px}.support-controls,.support-point-controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:16px 0}.support-controls label,.support-point-controls label{font-size:12px;font-weight:700;color:#607782}.support-controls select,.support-point-controls input{display:block;margin-top:6px;border:1px solid #cbd9da;border-radius:6px;padding:8px 10px;background:#fff;color:#173b47;font:inherit;font-size:13px}.support-controls select{min-width:160px}.support-controls span{font-size:12px;color:#466972;padding-bottom:8px}.support-map-wrap{height:570px;position:relative;border:1px solid #d5e1e1;background:#f7fbfa;border-radius:9px;overflow:hidden}.support-map-wrap canvas{cursor:crosshair}.support-legend{display:flex;flex-wrap:wrap;gap:10px 18px;padding:14px 0 4px;font-size:12px;color:#46616a}.support-legend span{display:flex;align-items:center;gap:7px}.support-color{display:inline-block;width:13px;height:13px;border-radius:50%;border:1px solid #fff;box-shadow:0 0 0 1px #9bafb0}.support-zero{background:#b7c0c4}.support-low{background:#afdfd2}.support-midlow{background:#63bdae}.support-midhigh{background:#278c83}.support-high{background:#15595f}.support-point-controls button{border:1px solid #aac8c4;background:#f5faf8;border-radius:6px;color:#175b60;font:inherit;font-size:12px;font-weight:700;padding:8px 11px;cursor:pointer}.support-point-controls button:disabled{opacity:.5;cursor:default}.support-detail{font-weight:700;color:#244f57}@media(max-width:700px){.support-map-wrap{height:440px}.support-section{padding:16px}.tabs{overflow-x:auto}.tabs button{white-space:nowrap}}
-.demo-banner{background:#fff1dc;border:1px solid #e6bb73;border-radius:8px;color:#664511;font-size:13px;font-weight:750;line-height:1.5;margin-top:16px;padding:10px 14px}
+#demo-details,#demo-map-source{display:none}
+body[data-mode=demo] .intro{padding:24px 2px 18px}
+body[data-mode=demo] .intro h1{font-size:clamp(25px,2.6vw,34px);margin:6px 0}
+body[data-mode=demo] .intro-stat,body[data-mode=demo] .tabs,body[data-mode=demo] .rule-box{display:none}
+body[data-mode=demo] #demo-details{display:block;margin:0 0 17px;border:1px solid #dce6e6;border-radius:9px;background:#fff;color:#46636c;font-size:12px}
+#demo-details summary{cursor:pointer;padding:10px 14px;font-weight:700;color:#245762}
+.demo-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0 14px 12px;line-height:1.5}
+.demo-detail-grid p{margin:4px 0}
+body[data-mode=demo] #demo-map-source{display:block;margin:7px 2px 0;color:#70898b;font-size:10px;line-height:1.4}
+body[data-mode=demo] .availability{margin-top:12px;padding:7px 10px}
+.donor-key{display:none}
+body[data-mode=demo] .donor-key:not([hidden]){display:grid;position:absolute;top:11px;left:11px;max-width:220px;gap:5px;background:#ffffffeb;border:1px solid #d6dfe0;border-radius:7px;padding:8px 10px;color:#33515a;font-size:10px;line-height:1.35;pointer-events:none}
+.donor-key strong{font-size:10px}.donor-list{display:flex;gap:4px 7px;flex-wrap:wrap}.donor-list span{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}.donor-key b{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;background:#713f9f;color:white;font-size:9px}
+body[data-mode=demo] .topbar{position:sticky;top:0;z-index:5}
+body[data-mode=demo] .local-badge{display:inline-flex;align-items:center;background:#d7ed75;color:#173e43;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:800;white-space:nowrap}
+body[data-mode=demo] footer{display:none}
+@media(max-width:540px){body[data-mode=demo] .top-sep,body[data-mode=demo] .topbar>div>span:last-child{display:none}body[data-mode=demo] .local-badge{font-size:10px;padding:6px 8px}}
+@media(max-width:800px){.demo-detail-grid{grid-template-columns:1fr;gap:6px}}

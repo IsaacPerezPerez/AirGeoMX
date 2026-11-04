@@ -5,7 +5,7 @@ O₃ proviene de productos oficiales SINAICA/INECC, rutas SCICA y datos validado
 - https://sinaica.inecc.gob.mx/scica/#descargas
 - https://sinaica.inecc.gob.mx/data.php?tipo=V
 
-La aplicación original lee `ZMVM_84_INEGI_2025.geojson` desde la raíz del proyecto. Este archivo de 84 demarcaciones procede de cartografía municipal INEGI; se omite de Git mientras se revisan sus manifiestos y condiciones de redistribución. La copia local que ejecute la app debe aportar ese mismo archivo auténtico, sin sustituirlo por polígonos ficticios. La elevación CEM 3.0 pertenece al experimento Ridge cerrado y no es requisito del NN/IDW de la app.
+La aplicación completa lee `ZMVM_84_INEGI_2025.geojson` desde la raíz del proyecto; ese archivo original permanece fuera de Git y debe aportarse sin sustituirlo por polígonos ficticios. La demo incluye un [derivado compacto de las mismas 84 áreas geoestadísticas](CARTOGRAFIA_DEMO.md) tras revisar los términos de libre uso del INEGI; conserva metadatos y vértices, con atribución y transformación documentadas. No se usa para declarar cobertura anual ni vigencia territorial en 2023. La elevación CEM 3.0 pertenece al experimento Ridge cerrado y no es requisito del NN/IDW de la app.
 
 ## Datos no incluidos
 

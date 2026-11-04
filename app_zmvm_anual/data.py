@@ -3,6 +3,7 @@ import csv
 import calendar
 from contextlib import closing
 from datetime import date
+import gzip
 import hashlib
 import json
 import math
@@ -57,23 +58,30 @@ class AnnualData:
         self.coords = {s['codigo']: {'latitud': float(s['latitud_ficha']), 'longitud': float(s['longitud_ficha'])} for s in self.stations}
         self.xy = geo.project(self.coords, self.rules['proyeccion'])
         self.municipalities = []
-        if not demo:
+        if demo:
+            with gzip.open(HERE / 'demo/municipios_84_inegi_2025.geojson.gz', 'rt', encoding='utf-8') as stream:
+                features = json.load(stream)['features']
+        else:
             features = json.loads((ROOT / 'ZMVM_84_INEGI_2025.geojson').read_text(encoding='utf-8'))['features']
-            if len(features) != 84:
-                raise ValueError('Demarcaciones incompletas')
-            for feature in features:
-                geom = feature['geometry']
-                polygons = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]
-                points = [p for poly in polygons for ring in poly for p in ring]
-                self.municipalities.append({'id': feature['properties']['cvegeo'], 'name': feature['properties']['nomgeo'],
-                    'polygons': polygons, 'bbox': (min(p[0] for p in points), min(p[1] for p in points),
-                                                  max(p[0] for p in points), max(p[1] for p in points))})
+        if len(features) != 84:
+            raise ValueError('Demarcaciones incompletas')
+        for feature in features:
+            geom = feature['geometry']
+            polygons = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]
+            points = [p for poly in polygons for ring in poly for p in ring]
+            west, south, east, north = (min(p[0] for p in points), min(p[1] for p in points),
+                                        max(p[0] for p in points), max(p[1] for p in points))
+            label = next(((lon, lat) for fx, fy in ((.5,.5),(.25,.5),(.75,.5),(.5,.25),(.5,.75),(.25,.25),(.75,.75))
+                          for lon, lat in ((west + fx * (east - west), south + fy * (north - south)),)
+                          if any(_polygon_covers(lon, lat, poly) for poly in polygons)), None)
+            self.municipalities.append({'id': feature['properties']['cvegeo'], 'name': feature['properties']['nomgeo'],
+                'polygons': polygons, 'bbox': (west, south, east, north), 'label': label})
         self.station_map = []
         for s in self.stations:
             c = self.coords[s['codigo']]
             self.station_map.append({'uid': s['uid'], 'code': s['codigo'], 'name': decisions[s['uid']]['nombre'],
                 'network': s['red'], 'source': s['fuente'], 'lat': c['latitud'], 'lon': c['longitud'],
-                'external': not bool(self.municipality(c['latitud'], c['longitud'])) if not demo else False})
+                'external': not bool(self.municipality(c['latitud'], c['longitud']))})
         if demo:
             self.demo_values = {}
             rows = read_csv(HERE / 'demo/synthetic_o3_2023.csv')
@@ -230,7 +238,7 @@ class AnnualData:
             'available_ranked': [c for _, c in result['ranking']], 'selected': selected,
             'hull': result['poligono'], 'neighbor': result['vecino'],
             'nn_ppm': result['estimacion_NN'], 'idw_ppm': result['estimacion_IDW']}
-        return {'mode': mode, 'point': point, 'territory': 'coordenadas_sin_limites' if self.demo else ('ZMVM' if point['municipalities'] else 'externa_objetivo'),
+        return {'mode': mode, 'point': point, 'territory': 'contexto_geoestadistico' if self.demo else ('ZMVM' if point['municipalities'] else 'externa_objetivo'),
             'target': target if mode == 'evaluacion' else None, 'available_count': available,
             'measurements': values, 'result': public, 'reference': reference,
             'errors': {'NN': public['nn_ppm'] - reference if public['emit'] and reference is not None else None,

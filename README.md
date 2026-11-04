@@ -34,7 +34,7 @@ En la raíz del clon, con Python 3.9 o posterior:
 py -3 app_zmvm_anual/server.py --demo
 ```
 
-Abra `http://127.0.0.1:8766`. También puede usar `iniciar_demo_windows.bat` o `./iniciar_demo_linux.sh` (en Linux, `python3 app_zmvm_anual/server.py --demo`). No se requiere red al ejecutar, ni base anual, índice SQLite o cartografía. La demo usa la misma interfaz y función fijada `estimar` de NN/IDW p=2. Los valores O₃ son **sintéticos, no mediciones**: una sola fecha ficticia, 15 de julio de 2023, horas 10:00, 11:00 y 12:00, con 32 posiciones de estaciones y unidades ppm. El CSV versionado ocupa **3 305 bytes**. Permite ver interior, estación retenida, abstención exterior, faltantes, cero y escasez de donantes. La vista de coordenadas no dibuja límites municipales ni cobertura anual. Véase [procedencia y alcance](app_zmvm_anual/demo/README.md).
+Abra `http://127.0.0.1:8766`. También puede usar `iniciar_demo_windows.bat` o `./iniciar_demo_linux.sh` (en Linux, `python3 app_zmvm_anual/server.py --demo`). No se requiere red al ejecutar, ni base anual o índice SQLite. La demo usa la misma interfaz y función fijada `estimar` de NN/IDW p=2. Los valores O₃ son **sintéticos, no mediciones**: una sola fecha ficticia, 15 de julio de 2023, horas 10:00, 11:00 y 12:00, con 32 posiciones de estaciones y unidades ppm. El CSV versionado ocupa **3 305 bytes**. Permite ver interior, estación retenida, abstención exterior, faltantes, cero y escasez de donantes. Incluye 824 969 bytes de [cartografía geoestadística INEGI derivada](docs/CARTOGRAFIA_DEMO.md) sólo como contexto visual, sin mapa de cobertura anual. Véase [procedencia y alcance de los valores](app_zmvm_anual/demo/README.md).
 
 ### Modo completo
 

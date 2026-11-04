@@ -50,8 +50,20 @@ class Handler(BaseHTTPRequestHandler):
         filename, content_type = files[path]
         raw = (STATIC / filename).read_bytes()
         if DATA.demo and filename == 'index.html':
-            raw = raw.replace(b'<body>', b'<body data-mode="demo">')
-            raw = raw.replace(b'<main>', '<main><div class="demo-banner" role="status">Modo demostración · 15 julio 2023, 10:00–12:00 · datos sintéticos, no mediciones · vista de coordenadas sin límites municipales</div>'.encode('utf-8'))
+            html = raw.decode('utf-8').replace('<body>', '<body data-mode="demo">')
+            for before, after in (
+                ('AirGeoMX · O₃ anual 2023', 'AirGeoMX · Demo · datos sintéticos'),
+                ('O₃ histórico · 2023', 'O₃ · ZMVM'),
+                ('● &nbsp; Datos locales · sin teselas', 'Demo · datos sintéticos'),
+                ('ZMVM · 2023 COMPLETO', '15 JULIO 2023 · TRES HORAS FICTICIAS'),
+                ('Explora una hora histórica y su soporte.', 'Explora una estimación de O₃.'),
+                ('84 demarcaciones y 32 estaciones de la red principal. Cada estimación corresponde sólo a la coordenada elegida; una hora publicada puede no tener soporte para estimar.',
+                 'Valores sintéticos, nunca mediciones. Consulta un punto o retén una estación sobre el mapa de la ZMVM.'),
+                ('Selecciona fecha, hora y punto para ver mediciones y soporte.',
+                 'Selecciona una hora ficticia y un punto para ver los valores sintéticos y el resultado.'),
+            ):
+                html = html.replace(before, after)
+            raw = html.encode('utf-8')
         return self.reply(200, raw, content_type)
 
     def do_POST(self):

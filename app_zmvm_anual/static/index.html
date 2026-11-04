@@ -18,6 +18,14 @@
       <p id="intro-copy">84 demarcaciones y 32 estaciones de la red principal. Cada estimación corresponde sólo a la coordenada elegida; una hora publicada puede no tener soporte para estimar.</p></div>
       <div class="intro-stat"><strong>5</strong><span>donantes disponibles<br>más cercanos</span></div>
     </section>
+    <details id="demo-details">
+      <summary>Datos, método y límites de la demo</summary>
+      <div class="demo-detail-grid">
+        <p><strong>Valores.</strong> Tres horas ficticias del 15 de julio de 2023, en ppm. Un campo vacío es faltante; 0.000 es un valor numérico. No hay observaciones ni métricas anuales en esta muestra.</p>
+        <p><strong>Estimación.</strong> Misma regla de la app anual: cinco donantes disponibles, NN e IDW p=2, interior estricto de su envolvente. La estación objetivo se excluye antes de ordenar donantes. El soporte geométrico no garantiza precisión.</p>
+        <p><strong>Geografía.</strong> Áreas geoestadísticas INEGI de diciembre de 2025 para las 84 demarcaciones nominales de la ZMVM según DOF 25-08-2026. Sirven como contexto visual: no verifican límites de 2023 ni se usan para ampliar la emisión de la demo. Las posiciones de ficha de las estaciones tampoco tienen vigencia histórica comprobada.</p>
+      </div>
+    </details>
     <nav class="tabs" aria-label="Secciones">
       <button id="tab-map" class="active" type="button">Mapa y estimación</button>
       <button id="tab-support" type="button">Soporte territorial</button>
@@ -47,11 +55,13 @@
       </aside>
       <div class="main-column">
         <section class="map-panel panel"><div class="section-head"><span class="step">02</span><h2>Territorio y estaciones</h2><span id="map-coords" class="map-coords"></span></div>
-          <div class="map-wrap"><canvas id="map" aria-label="Vista interactiva de coordenadas y estaciones; haz clic para elegir un punto"></canvas>
+          <div class="map-wrap"><canvas id="map" aria-label="Mapa interactivo de las 84 áreas geoestadísticas y estaciones de la ZMVM; haz clic para elegir un punto"></canvas>
             <div id="map-tooltip" class="map-tooltip" hidden></div>
+            <div id="donor-key" class="donor-key" aria-live="polite" hidden></div>
             <div class="map-tools"><button id="zoom-in" type="button" title="Acercar">+</button><button id="zoom-out" type="button" title="Alejar">−</button></div>
             <div class="map-hint">Clic: elegir punto · Rueda: zoom · Arrastrar: desplazar</div>
-          </div><div class="view-actions"><button id="reset-view" type="button">Ver todas las estaciones</button><button id="center-point" type="button">Centrar en el punto consultado</button></div><div class="legend"><span id="area-legend"><i class="legend-area"></i> 84 demarcaciones</span><span><i class="legend-station"></i> Estación con dato</span><span><i class="legend-missing"></i> Estación sin dato</span><span><i class="legend-donor"></i> Donante seleccionado</span><span id="external-legend"><i class="legend-external"></i> Anillo: estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Envolvente de cinco donantes</span></div>
+          </div><div class="view-actions"><button id="reset-view" type="button">Ver toda la ZMVM</button><button id="center-point" type="button">Centrar en el punto consultado</button></div><div class="legend"><span id="area-legend"><i class="legend-area"></i> 84 demarcaciones</span><span><i class="legend-station"></i> Estación con dato</span><span><i class="legend-missing"></i> Estación sin dato</span><span><i class="legend-donor"></i> Donante seleccionado</span><span id="external-legend"><i class="legend-external"></i> Anillo: estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Envolvente de cinco donantes</span></div>
+          <p id="demo-map-source">Fuente: INEGI, Marco Geoestadístico, diciembre de 2025 · selección ZMVM y atributos reducidos por AirGeoMX; límites sin alteración de vértices.</p>
         </section>
         <section class="results panel" id="results"><div class="section-head"><span class="step">03</span><h2>Resultado en la coordenada</h2></div><p class="placeholder">Selecciona fecha, hora y punto para ver mediciones y soporte.</p></section>
       </div>
