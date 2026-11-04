@@ -2,6 +2,14 @@
 
 Esta copia contiene código real y resultados resumidos, pero excluye las bases horarias, originales de descarga, predicciones completas, índice SQLite, cartografía INEGI y datos CEM. Mantenga los nombres de carpetas tal como están: el código original usa rutas relativas entre carpetas hermanas y hashes fijos. No cambie archivos científicos para acomodar una reproducción.
 
+## Modo demostración desde un clon limpio
+
+Con Python 3.9 o posterior, desde la raíz del clon ejecute `py -3 app_zmvm_anual/server.py --demo` en Windows o `python3 app_zmvm_anual/server.py --demo` en Linux. Abra `http://127.0.0.1:8766`. Los lanzadores son `iniciar_demo_windows.bat` y `./iniciar_demo_linux.sh` (en Linux puede necesitar `chmod +x iniciar_demo_linux.sh`). No se instala ningún paquete Python para la demo y, una vez instalado Python, no se requiere red. Detenga con Ctrl+C.
+
+El modo se identifica permanentemente en la página. Sólo permite `2023-07-15` y las horas 10, 11 y 12; rechaza otras etiquetas en el servidor. Los 96 valores, de los cuales varios son vacíos y uno es cero, son **sintéticos**. Use 10:00 y coordenada `19.4, -99.12` para emisión interior; retenga `MER` para comprobar que no se autoutiliza; use `19.9, -100` para abstención exterior; use 11:00 para ver MER faltante y TLA igual a cero; a las 12:00 sólo hay cuatro donantes. Las coordenadas se ven sobre un plano sin límites municipales. Las pestañas de soporte y métricas anuales no se ofrecen en esta modalidad. Véase [procedencia de la muestra](../app_zmvm_anual/demo/README.md).
+
+Compruebe los casos con `py -3 -m unittest discover -s app_zmvm_anual -p test_demo.py -v` o el comando equivalente con `python3`. La validación de clon limpio y sistemas efectivamente probados se registra en el PR; las instrucciones Linux no implican una prueba en Linux.
+
 ## Windows
 
 Instale Python 3.9 o posterior. Desde la raíz del clon, las comprobaciones sin datos externos son:

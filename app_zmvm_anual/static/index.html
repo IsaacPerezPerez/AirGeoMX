@@ -14,8 +14,8 @@
   </header>
   <main>
     <section class="intro">
-      <div><div class="eyebrow">ZMVM · 2023 COMPLETO</div><h1>Explora una hora histórica y su soporte.</h1>
-      <p>84 demarcaciones y 32 estaciones de la red principal. Cada estimación corresponde sólo a la coordenada elegida; una hora publicada puede no tener soporte para estimar.</p></div>
+      <div><div id="intro-eyebrow" class="eyebrow">ZMVM · 2023 COMPLETO</div><h1 id="intro-title">Explora una hora histórica y su soporte.</h1>
+      <p id="intro-copy">84 demarcaciones y 32 estaciones de la red principal. Cada estimación corresponde sólo a la coordenada elegida; una hora publicada puede no tener soporte para estimar.</p></div>
       <div class="intro-stat"><strong>5</strong><span>donantes disponibles<br>más cercanos</span></div>
     </section>
     <nav class="tabs" aria-label="Secciones">
@@ -28,30 +28,30 @@
         <div class="section-head"><span class="step">01</span><h2>Configura la consulta</h2></div>
         <fieldset class="mode-picker"><legend>Modo</legend>
           <label><input type="radio" name="mode" value="consulta" checked><span><strong>Consulta de un punto</strong><small>Estimación exploratoria</small></span></label>
-          <label><input type="radio" name="mode" value="evaluacion"><span><strong>Estación retenida</strong><small>Comparar con observación</small></span></label>
+          <label><input type="radio" name="mode" value="evaluacion"><span><strong>Estación retenida</strong><small id="heldout-copy">Comparar con observación</small></span></label>
         </fieldset>
-        <div class="date-row"><label>Fecha publicada<input id="date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-15"></label>
-          <label>Hora publicada<select id="hour"></select></label></div>
+        <div class="date-row"><label><span id="date-label">Fecha publicada</span><input id="date" type="date" min="2023-01-01" max="2023-12-31" value="2023-07-15"></label>
+          <label><span id="hour-label">Hora publicada</span><select id="hour"></select></label></div>
         <p id="availability" class="availability" aria-live="polite">Cargando disponibilidad…</p>
         <div id="point-controls">
-          <label>Demarcación para resaltar<select id="municipality"><option value="">Todas las demarcaciones</option></select></label>
-          <div class="field-note">Elige una demarcación y haz clic dentro de ella. La selección no asigna una concentración a todo su polígono.</div>
+          <div id="municipality-controls"><label>Demarcación para resaltar<select id="municipality"><option value="">Todas las demarcaciones</option></select></label>
+          <div class="field-note">Elige una demarcación y haz clic dentro de ella. La selección no asigna una concentración a todo su polígono.</div></div>
           <div class="coordinate-row"><label>Latitud<input id="lat" type="number" step="any" value="19.400000000"></label>
             <label>Longitud<input id="lon" type="number" step="any" value="-99.120000000"></label></div>
           <button class="primary" id="estimate" type="button">Estimar en este punto <span>→</span></button>
         </div>
         <div id="station-controls" hidden><label>Estación objetivo retenida<select id="target"></select></label>
-          <div class="field-note">La identidad del objetivo se excluye antes de ordenar donantes (estaciones utilizadas). La observación se usa sólo después de estimar.</div>
+          <div id="heldout-note" class="field-note">La identidad del objetivo se excluye antes de ordenar donantes (estaciones utilizadas). La observación se usa sólo después de estimar.</div>
           <button class="primary" id="evaluate" type="button">Evaluar estación <span>→</span></button></div>
         <div class="rule-box"><strong>Regla anual fijada</strong><p>k=5 · NN e IDW p=2 · interior estricto de la envolvente de las cinco estaciones utilizadas. El soporte geométrico permite emitir; no garantiza precisión.</p></div>
       </aside>
       <div class="main-column">
         <section class="map-panel panel"><div class="section-head"><span class="step">02</span><h2>Territorio y estaciones</h2><span id="map-coords" class="map-coords"></span></div>
-          <div class="map-wrap"><canvas id="map" aria-label="Mapa interactivo de la ZMVM; haz clic para elegir un punto"></canvas>
+          <div class="map-wrap"><canvas id="map" aria-label="Vista interactiva de coordenadas y estaciones; haz clic para elegir un punto"></canvas>
             <div id="map-tooltip" class="map-tooltip" hidden></div>
             <div class="map-tools"><button id="zoom-in" type="button" title="Acercar">+</button><button id="zoom-out" type="button" title="Alejar">−</button></div>
             <div class="map-hint">Clic: elegir punto · Rueda: zoom · Arrastrar: desplazar</div>
-          </div><div class="view-actions"><button id="reset-view" type="button">Ver toda la ZMVM</button><button id="center-point" type="button">Centrar en el punto consultado</button></div><div class="legend"><span><i class="legend-area"></i> 84 demarcaciones</span><span><i class="legend-station"></i> Estación con dato</span><span><i class="legend-missing"></i> Estación sin dato</span><span><i class="legend-donor"></i> Donante seleccionado</span><span><i class="legend-external"></i> Anillo: estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Envolvente de cinco donantes</span></div>
+          </div><div class="view-actions"><button id="reset-view" type="button">Ver todas las estaciones</button><button id="center-point" type="button">Centrar en el punto consultado</button></div><div class="legend"><span id="area-legend"><i class="legend-area"></i> 84 demarcaciones</span><span><i class="legend-station"></i> Estación con dato</span><span><i class="legend-missing"></i> Estación sin dato</span><span><i class="legend-donor"></i> Donante seleccionado</span><span id="external-legend"><i class="legend-external"></i> Anillo: estación externa</span><span><i class="legend-point"></i> Punto consultado</span><span><i class="legend-hull"></i> Envolvente de cinco donantes</span></div>
         </section>
         <section class="results panel" id="results"><div class="section-head"><span class="step">03</span><h2>Resultado en la coordenada</h2></div><p class="placeholder">Selecciona fecha, hora y punto para ver mediciones y soporte.</p></section>
       </div>

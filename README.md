@@ -26,6 +26,18 @@ NN e IDW comparten las claves evaluables de cada año. Las medias con igual peso
 
 Python 3.9 o posterior sirve para la aplicación y adquisición; NumPy es necesario para la evaluación anual y temporal, y Matplotlib para sus figuras. La aplicación usa la biblioteca estándar. Las pruebas que no requieren originales se indican en [Instalación y verificación](docs/INTEGRACION_LOCAL.md).
 
+### Demo desde un clon limpio
+
+En la raíz del clon, con Python 3.9 o posterior:
+
+```powershell
+py -3 app_zmvm_anual/server.py --demo
+```
+
+Abra `http://127.0.0.1:8766`. También puede usar `iniciar_demo_windows.bat` o `./iniciar_demo_linux.sh` (en Linux, `python3 app_zmvm_anual/server.py --demo`). No se requiere red al ejecutar, ni base anual, índice SQLite o cartografía. La demo usa la misma interfaz y función fijada `estimar` de NN/IDW p=2. Los valores O₃ son **sintéticos, no mediciones**: una sola fecha ficticia, 15 de julio de 2023, horas 10:00, 11:00 y 12:00, con 32 posiciones de estaciones y unidades ppm. El CSV versionado ocupa **3 305 bytes**. Permite ver interior, estación retenida, abstención exterior, faltantes, cero y escasez de donantes. La vista de coordenadas no dibuja límites municipales ni cobertura anual. Véase [procedencia y alcance](app_zmvm_anual/demo/README.md).
+
+### Modo completo
+
 Para arrancar la app hay que aportar en la misma estructura local la base horaria 2023 verificada y la cartografía `ZMVM_84_INEGI_2025.geojson`. Después se genera `app_zmvm_anual/mediciones_2023.sqlite` con `preparar_indice.py` y se ejecuta `server.py` en `127.0.0.1:8766`. El índice y los originales no se distribuyen en Git. Las pruebas de la app que comparan predicciones guardadas requieren además los bloques de predicciones de 2023. La reproducción completa de 2024 y Ridge necesita sus originales y datos CEM conservados fuera del repositorio. No se descargaron ni recalcularon esos datos para esta entrega.
 
 ## Límites y trabajo pendiente

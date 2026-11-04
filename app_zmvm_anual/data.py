@@ -31,7 +31,8 @@ def read_csv(path):
 
 
 class AnnualData:
-    def __init__(self):
+    def __init__(self, demo=False):
+        self.demo = demo
         self.config = json.loads((ROOT / 'evaluacion_anual_o3_2023_v1/configuracion_fijada.json').read_text(encoding='utf-8'))
         for entry in self.config['codigo'].values():
             path = ROOT / entry['ruta']
@@ -55,23 +56,42 @@ class AnnualData:
             raise ValueError('Identidad o coordenadas de la red principal alteradas')
         self.coords = {s['codigo']: {'latitud': float(s['latitud_ficha']), 'longitud': float(s['longitud_ficha'])} for s in self.stations}
         self.xy = geo.project(self.coords, self.rules['proyeccion'])
-        features = json.loads((ROOT / 'ZMVM_84_INEGI_2025.geojson').read_text(encoding='utf-8'))['features']
-        if len(features) != 84:
-            raise ValueError('Demarcaciones incompletas')
         self.municipalities = []
-        for feature in features:
-            geom = feature['geometry']
-            polygons = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]
-            points = [p for poly in polygons for ring in poly for p in ring]
-            self.municipalities.append({'id': feature['properties']['cvegeo'], 'name': feature['properties']['nomgeo'],
-                'polygons': polygons, 'bbox': (min(p[0] for p in points), min(p[1] for p in points),
-                                              max(p[0] for p in points), max(p[1] for p in points))})
+        if not demo:
+            features = json.loads((ROOT / 'ZMVM_84_INEGI_2025.geojson').read_text(encoding='utf-8'))['features']
+            if len(features) != 84:
+                raise ValueError('Demarcaciones incompletas')
+            for feature in features:
+                geom = feature['geometry']
+                polygons = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]
+                points = [p for poly in polygons for ring in poly for p in ring]
+                self.municipalities.append({'id': feature['properties']['cvegeo'], 'name': feature['properties']['nomgeo'],
+                    'polygons': polygons, 'bbox': (min(p[0] for p in points), min(p[1] for p in points),
+                                                  max(p[0] for p in points), max(p[1] for p in points))})
         self.station_map = []
         for s in self.stations:
             c = self.coords[s['codigo']]
             self.station_map.append({'uid': s['uid'], 'code': s['codigo'], 'name': decisions[s['uid']]['nombre'],
                 'network': s['red'], 'source': s['fuente'], 'lat': c['latitud'], 'lon': c['longitud'],
-                'external': not bool(self.municipality(c['latitud'], c['longitud']))})
+                'external': not bool(self.municipality(c['latitud'], c['longitud'])) if not demo else False})
+        if demo:
+            self.demo_values = {}
+            rows = read_csv(HERE / 'demo/synthetic_o3_2023.csv')
+            for row in rows:
+                key = (row['fecha'], int(row['hora']))
+                if row['uid'] not in self.by_uid or row['valor_ppm'] == '':
+                    value = None
+                else:
+                    value = float(row['valor_ppm'])
+                    if not math.isfinite(value) or value < 0:
+                        raise ValueError('Valor sintético inválido')
+                if row['uid'] not in self.by_uid or row['uid'] in self.demo_values.setdefault(key, {}):
+                    raise ValueError('UID sintético duplicado o desconocido')
+                self.demo_values[key][row['uid']] = value
+            if not self.demo_values or any(len(v) != 32 for v in self.demo_values.values()):
+                raise ValueError('Muestra sintética incompleta')
+            self.labels = sorted(self.demo_values)
+            return
         index = HERE / 'mediciones_2023.sqlite'
         if not index.exists():
             raise FileNotFoundError('Falta el índice local. Ejecute preparar_indice.py una vez.')
@@ -151,6 +171,10 @@ class AnnualData:
     def map_data(self):
         return {'municipalities': self.municipalities, 'stations': self.station_map}
 
+    def info_data(self):
+        return {'demo': self.demo, 'labels': [{'date': d, 'hour': h} for d, h in self.labels] if self.demo else None,
+                'data_type': 'sintéticos; no son mediciones' if self.demo else 'mediciones anuales verificadas'}
+
     def values_at(self, day, hour):
         try:
             d = date.fromisoformat(day)
@@ -158,6 +182,11 @@ class AnnualData:
             raise ValueError('Fecha inválida')
         if d.year != 2023 or type(hour) is not int or not 0 <= hour < 24:
             raise ValueError('Seleccione una etiqueta publicada de 2023')
+        if self.demo:
+            if (day, hour) not in self.demo_values:
+                raise ValueError('Etiqueta no incluida en la muestra sintética')
+            values = self.demo_values[(day, hour)]
+            return {s['codigo']: values[s['uid']] for s in self.stations}
         with closing(sqlite3.connect(f'file:{(HERE / "mediciones_2023.sqlite").as_posix()}?mode=ro', uri=True)) as db:
             rows = db.execute('SELECT uid, valor FROM mediciones WHERE fecha=? AND hora=?', (day, hour)).fetchall()
         if len(rows) != 32:
@@ -172,7 +201,7 @@ class AnnualData:
             if lat is None or lon is None or not all(math.isfinite(v) for v in (lat, lon)) or abs(lat) > 90 or abs(lon) > 180:
                 raise ValueError('Coordenadas válidas obligatorias')
             point = {'lat': lat, 'lon': lon, 'municipalities': self.municipality(lat, lon)}
-            if not point['municipalities']:
+            if not self.demo and not point['municipalities']:
                 return {'mode': mode, 'point': point, 'territory': 'fuera_de_ZMVM', 'available_count': available,
                     'measurements': values, 'result': None, 'reference': None, 'errors': None}
             code = '__PUNTO__'
@@ -201,7 +230,7 @@ class AnnualData:
             'available_ranked': [c for _, c in result['ranking']], 'selected': selected,
             'hull': result['poligono'], 'neighbor': result['vecino'],
             'nn_ppm': result['estimacion_NN'], 'idw_ppm': result['estimacion_IDW']}
-        return {'mode': mode, 'point': point, 'territory': 'ZMVM' if point['municipalities'] else 'externa_objetivo',
+        return {'mode': mode, 'point': point, 'territory': 'coordenadas_sin_limites' if self.demo else ('ZMVM' if point['municipalities'] else 'externa_objetivo'),
             'target': target if mode == 'evaluacion' else None, 'available_count': available,
             'measurements': values, 'result': public, 'reference': reference,
             'errors': {'NN': public['nn_ppm'] - reference if public['emit'] and reference is not None else None,
