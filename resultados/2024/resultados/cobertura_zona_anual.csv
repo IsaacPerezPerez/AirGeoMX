@@ -1,6 +1,0 @@
-﻿periodo,ambito,codigo,zona,estaciones_fijas,casos,referencia_numerico,referencia_nulo_publicado,referencia_etiqueta_no_recuperada,emision,evaluable,emision_sin_referencia,abstencion,motivo_donantes_disponibles_menor_k,motivo_sin_geometria_suficiente,motivo_borde,motivo_exterior,cobertura_emision_pct,cobertura_evaluable_pct
-2024,centro,,centro,15,131760,106767,24993,0,81805,66349,15456,49955,3441,0,0,46514,62.086369156041286,50.35595021250759
-2024,norte,,norte,5,43920,6918,1866,35136,0,0,0,43920,1138,0,0,42782,0.0,0.0
-2024,oriente,,oriente,2,17568,6935,1849,8784,0,0,0,17568,457,0,0,17111,0.0,0.0
-2024,poniente,,poniente,2,17568,14531,3037,0,1238,1117,121,16330,454,0,0,15876,7.046903460837887,6.358151183970856
-2024,sur,,sur,8,70272,56695,13577,0,31590,27921,3669,38682,1819,0,0,36863,44.95389344262295,39.732752732240435

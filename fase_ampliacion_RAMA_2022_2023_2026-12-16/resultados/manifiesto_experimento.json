@@ -1,0 +1,209 @@
+{
+  "generated_date": "2026-12-16",
+  "raw_archives": [
+    {
+      "year": 2022,
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\22RAMA.zip",
+      "bytes": 3237232,
+      "sha256": "058ce560e5a99b535786d42392731c62c9be6f7805d462d0a02b70bb38b864f1",
+      "crc_error": null,
+      "entries": [
+        {
+          "name": "2022NO.xls",
+          "bytes": 2270720
+        },
+        {
+          "name": "2022NO2.xls",
+          "bytes": 2323968
+        },
+        {
+          "name": "2022NOX.xls",
+          "bytes": 2270720
+        },
+        {
+          "name": "2022O3.xls",
+          "bytes": 2323968
+        },
+        {
+          "name": "2022PM10.xls",
+          "bytes": 1900032
+        },
+        {
+          "name": "2022PM25.xls",
+          "bytes": 1688064
+        },
+        {
+          "name": "2022PMCO.xls",
+          "bytes": 1317376
+        },
+        {
+          "name": "2022SO2.xls",
+          "bytes": 2165248
+        },
+        {
+          "name": "2022CO.xls",
+          "bytes": 2618880
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\23RAMA.zip",
+      "bytes": 3146826,
+      "sha256": "3e1cd7799a2f5d7c571455c2f10cc1eeca50558c046c93da3ef254bc5f4dc847",
+      "crc_error": null,
+      "entries": [
+        {
+          "name": "2023NO2.xls",
+          "bytes": 2217984
+        },
+        {
+          "name": "2023NOX.xls",
+          "bytes": 2059264
+        },
+        {
+          "name": "2023O3.xls",
+          "bytes": 2217984
+        },
+        {
+          "name": "2023PM10.xls",
+          "bytes": 1794048
+        },
+        {
+          "name": "2023PM25.xls",
+          "bytes": 1582080
+        },
+        {
+          "name": "2023PMCO.xls",
+          "bytes": 1211392
+        },
+        {
+          "name": "2023SO2.xls",
+          "bytes": 2112000
+        },
+        {
+          "name": "2023CO.xls",
+          "bytes": 2557440
+        },
+        {
+          "name": "2023NO.xls",
+          "bytes": 2059264
+        }
+      ]
+    }
+  ],
+  "station_roster_path": "desarrollo_modelo_particulas_2022_2023_2026-12-10\\datos\\estaciones_rama_incluidas.csv",
+  "station_roster_sha256": "94fa0d088a4601a1c5113cb5ecafad1747923fb3094995ddaf5ec970b77c4d4f",
+  "geography_mapping_path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\resultados\\estaciones_georreferenciadas_RAMA_2023.csv",
+  "geography_mapping_sha256": "657f2a0c3cf4f745a12959c0bce2ccb4b72999a7e8d542550e51185ab7646594",
+  "station_count": 32,
+  "variables": [
+    "O3",
+    "CO",
+    "NO2",
+    "SO2",
+    "NO",
+    "NOX",
+    "PM25",
+    "PM10",
+    "PMCO"
+  ],
+  "units": {
+    "O3": {
+      "source": "ppb",
+      "standardized": "ppm",
+      "factor": 0.001,
+      "column": "O3_ppm"
+    },
+    "CO": {
+      "source": "ppm",
+      "standardized": "ppm",
+      "factor": 1.0,
+      "column": "CO_ppm"
+    },
+    "NO2": {
+      "source": "ppb",
+      "standardized": "ppm",
+      "factor": 0.001,
+      "column": "NO2_ppm"
+    },
+    "SO2": {
+      "source": "ppb",
+      "standardized": "ppm",
+      "factor": 0.001,
+      "column": "SO2_ppm"
+    },
+    "NO": {
+      "source": "ppb",
+      "standardized": "ppm",
+      "factor": 0.001,
+      "column": "NO_ppm"
+    },
+    "NOX": {
+      "source": "ppb",
+      "standardized": "ppm",
+      "factor": 0.001,
+      "column": "NOX_ppm"
+    },
+    "PM25": {
+      "source": "ug/m3",
+      "standardized": "ug/m3",
+      "factor": 1.0,
+      "column": "PM25_ug_m3"
+    },
+    "PM10": {
+      "source": "ug/m3",
+      "standardized": "ug/m3",
+      "factor": 1.0,
+      "column": "PM10_ug_m3"
+    },
+    "PMCO": {
+      "source": "ug/m3",
+      "standardized": "ug/m3",
+      "factor": 1.0,
+      "column": "PMCO_ug_m3"
+    }
+  },
+  "missing_rule": "RAMA -99 and blank cells are missing; zero is retained; negative numeric values are flagged and preserved for review.",
+  "clock_rule": "Keep RAMA FECHA and HORA 1-24 unchanged; no inferred timezone conversion.",
+  "train_validation": {
+    "train": [
+      "2022-01-01",
+      "2022-08-07"
+    ],
+    "temporal_validation": [
+      "2022-08-08",
+      "2022-10-19"
+    ],
+    "prior_q4_2022_excluded": [
+      "2022-10-20",
+      "2022-12-31"
+    ],
+    "heldout_stations": [
+      "ACO",
+      "AJM",
+      "ATI",
+      "BJU",
+      "FAC",
+      "MON",
+      "SAG",
+      "TLI"
+    ]
+  },
+  "spatial_rule": {
+    "k": 5,
+    "minimum_donors": 3,
+    "idw_power": 2,
+    "max_kth_distance_km": 22.65270874833184,
+    "heldout_stations_excluded_from_training_and_donors": true
+  },
+  "model_family_parameters": {
+    "linear": "StandardScaler + LinearRegression",
+    "ridge": "StandardScaler + Ridge(alpha=1)",
+    "random_forest": "100 trees, depth 12, leaf 4, seed 42",
+    "gradient_boosting": "100 estimators, depth 2, Huber, learning rate .05, leaf 8, seed 42"
+  },
+  "model_use_warning": "All 2022 expanded-feature results are exploratory; 2023 was used in prior project development and is not rescored for candidate selection.",
+  "pmco_policy": "PMCO is excluded from features because raw observations satisfy PM10 approximately equals PM25 plus PMCO to measurement rounding.",
+  "complementary_pm_policy": "PM10-to-PM2.5 and PM2.5-to-PM10 are measured only for leakage diagnosis, not accepted as predictors because the target is a component of the other measurement under the observed PMco identity."
+}

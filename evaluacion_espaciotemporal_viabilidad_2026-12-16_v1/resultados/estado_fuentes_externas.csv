@@ -1,0 +1,7 @@
+﻿source,availability,note
+RAMA 2023,verified local six-pollutant annual source,"used only for data coverage, concurrent predictors, and potential gaps; no 2023 model scoring/selection"
+RAMA 2024,"official annual portal, local download blocked",HEAD for 24RAMA.zip denied by socket/network policy; no source bytes/hash; not an external PM test
+REDMET,official annual hourly archive portal; local data absent,24REDMET.zip HEAD blocked; meteorological variables not tested
+SINAICA O3 2024,prior local partial archive; 27 series recovered,O3 only; five station routes absent; not a PM external evaluation
+INECC Hidalgo,local validated CSV for 2022 only,"9 network stations, 4 in 84 polygons per source manifest; local hour labels 0-23 versus RAMA 1-24; keep sources separate pending clock harmonization"
+SINAICA Morelos,official system/station catalog present; no compatible local hourly dataset verified,potential regional extension outside current 84-demarcation scope; do not attribute to ZMVM polygon surface

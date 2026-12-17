@@ -1,0 +1,15 @@
+﻿target,candidate_id,station_code,fecha,hora_original,CO_ppm,observed,estimated
+PM10,linear__C_gases_time_space_station,BJU,2023-12-19,6,-0.01,57.0,12.552379
+PM10,linear__C_gases_time_space_station,SAG,2023-11-29,4,-0.02,11.0,16.997702
+PM10,linear__C_gases_time_space_station,SAG,2023-11-29,5,-0.02,14.0,16.546957
+PM10,linear__C_gases_time_space_station,UIZ,2023-12-27,1,-0.02,11.0,13.205268
+PM10,linear__C_gases_time_space_station,UIZ,2023-12-27,3,-0.04,26.0,11.951612
+PM10,linear__C_gases_time_space_station,UIZ,2023-12-27,4,-0.03,13.0,12.567547
+PM10,linear__C_gases_time_space_station,UIZ,2023-12-27,6,-0.03,11.0,13.064763
+PM2.5,linear__C_gases_time_space_station,BJU,2023-12-19,6,-0.01,43.0,12.208235
+PM2.5,linear__C_gases_time_space_station,SAG,2023-11-29,4,-0.02,6.0,9.6243942
+PM2.5,linear__C_gases_time_space_station,SAG,2023-11-29,5,-0.02,9.0,9.4830011
+PM2.5,linear__C_gases_time_space_station,UIZ,2023-12-27,1,-0.02,7.0,5.5036934
+PM2.5,linear__C_gases_time_space_station,UIZ,2023-12-27,3,-0.04,11.0,7.2790589
+PM2.5,linear__C_gases_time_space_station,UIZ,2023-12-27,4,-0.03,5.0,8.5883323
+PM2.5,linear__C_gases_time_space_station,UIZ,2023-12-27,6,-0.03,8.0,9.4193374

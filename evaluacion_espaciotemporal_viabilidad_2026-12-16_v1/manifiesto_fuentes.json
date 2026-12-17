@@ -1,0 +1,75 @@
+{
+  "generated": "2026-12-16",
+  "files": [
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\22RAMA.zip",
+      "bytes": 3237232,
+      "sha256": "058ce560e5a99b535786d42392731c62c9be6f7805d462d0a02b70bb38b864f1"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\23RAMA.zip",
+      "bytes": 3146826,
+      "sha256": "3e1cd7799a2f5d7c571455c2f10cc1eeca50558c046c93da3ef254bc5f4dc847"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10\\datos\\rama_2022_desarrollo.csv",
+      "bytes": 47657896,
+      "sha256": "bfd803df762f71fdb4be7f24b76a6a76791d608641c493a82c4f23fb5e8e1d59"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10\\datos\\rama_2023_externo.csv",
+      "bytes": 88952510,
+      "sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10\\datos\\estaciones_rama_incluidas.csv",
+      "bytes": 18175,
+      "sha256": "94fa0d088a4601a1c5113cb5ecafad1747923fb3094995ddaf5ec970b77c4d4f"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10\\datos\\cobertura_RAMA_2023_por_estacion_variable.csv",
+      "bytes": 11357,
+      "sha256": "15d7bf256d03c287555e012573da79fccec2464941bae53be8e0f088524dde05"
+    },
+    {
+      "path": "ZMVM_84_INEGI_2025.geojson",
+      "bytes": 2734276,
+      "sha256": "41dcb1108ddf59df49e8ef21e2d03bf3fc5b20a108bb76f8842317f607bca728"
+    },
+    {
+      "path": "evaluacion_temporal_o3_2024_v1\\base_o3_2024.csv",
+      "bytes": 67715877,
+      "sha256": "68d3e8ba7dc890f77463bfc65a4c998958ecd1a253b6cdd66a6494a7e4e8220f"
+    },
+    {
+      "path": "evaluacion_temporal_o3_2024_v1\\base_o3_2024.manifiesto.json",
+      "bytes": 16216,
+      "sha256": "2d2a9aef1dea42419f4e99a85adaf7ab51d1f4ea7c98354f9f4f0fea9b131330"
+    }
+  ],
+  "missing": [],
+  "original_zip_crc": [
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\22RAMA.zip",
+      "sha256": "058ce560e5a99b535786d42392731c62c9be6f7805d462d0a02b70bb38b864f1",
+      "bytes": 3237232,
+      "crc_error": null
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1\\originales\\23RAMA.zip",
+      "sha256": "3e1cd7799a2f5d7c571455c2f10cc1eeca50558c046c93da3ef254bc5f4dc847",
+      "bytes": 3146826,
+      "crc_error": null
+    }
+  ],
+  "units": {
+    "O3": "ppb->ppm x0.001",
+    "CO": "ppm",
+    "NO2": "ppb->ppm x0.001",
+    "SO2": "ppb->ppm x0.001",
+    "PM2.5": "ug/m3",
+    "PM10": "ug/m3"
+  },
+  "missing_codes": "-99/blanks standardized to missing; zero retained",
+  "time": "RAMA HORA 1-24 retained; no date or timezone shift"
+}

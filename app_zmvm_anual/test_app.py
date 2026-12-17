@@ -1,12 +1,48 @@
 """Contrastes puntuales contra predicciones anuales conservadas y casos límite."""
 import csv
 import json
+from html.parser import HTMLParser
 from pathlib import Path
 import unittest
 
 from data import AnnualData
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+class _MarkupTree(HTMLParser):
+    VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
+
+    def __init__(self):
+        super().__init__()
+        self.stack = []
+        self.elements = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        element_id = attrs.get('id')
+        parent_tag = self.stack[-1][0] if self.stack else None
+        ancestors = [item[1] for item in self.stack if item[1]]
+        if element_id:
+            self.elements[element_id] = {'tag': tag, 'parent_tag': parent_tag, 'ancestors': ancestors}
+        if tag not in self.VOID:
+            self.stack.append((tag, element_id))
+
+    def handle_startendtag(self, tag, attrs):
+        attrs = dict(attrs)
+        element_id = attrs.get('id')
+        if element_id:
+            self.elements[element_id] = {
+                'tag': tag,
+                'parent_tag': self.stack[-1][0] if self.stack else None,
+                'ancestors': [item[1] for item in self.stack if item[1]],
+            }
+
+    def handle_endtag(self, tag):
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index][0] == tag:
+                del self.stack[index:]
+                break
 
 
 def saved(month, code, day, hour):
@@ -28,6 +64,83 @@ class AnnualAppTest(unittest.TestCase):
             self.assertEqual(len(self.data.values_at(day, 0)), 32)
         with self.assertRaises(ValueError):
             self.data.values_at('2024-01-01', 0)
+
+    def test_primary_views_are_siblings_and_particles_remain_in_analysis(self):
+        html = (Path(__file__).resolve().parent / 'static' / 'index.html').read_text(encoding='utf-8')
+        parser = _MarkupTree()
+        parser.feed(html)
+        main_views = ('explorer-section', 'analysis-view', 'metrics-section', 'support-section')
+        for section_id in main_views:
+            with self.subTest(section=section_id):
+                self.assertIn(section_id, parser.elements)
+                element = parser.elements[section_id]
+                self.assertEqual(element['parent_tag'], 'main')
+                self.assertFalse(set(main_views) - {section_id} & set(element['ancestors']))
+                self.assertIn(f'tab-{section_id.removesuffix("-section").replace("-view", "")}', parser.elements)
+        self.assertIn('analysis-view', parser.elements['particles-section']['ancestors'])
+        for section_id in ('metrics-section', 'support-section'):
+            self.assertNotIn('analysis-view', parser.elements[section_id]['ancestors'])
+        required_controls = (
+            'tab-explorer', 'tab-analysis', 'tab-metrics', 'tab-support',
+            'explorer-pollutant', 'explorer-date', 'explorer-hour', 'explorer-station', 'explorer-municipality',
+            'geo-display-mode', 'study-highlights', 'annual-availability-pollutant',
+            'annual-availability-period', 'annual-availability-table',
+            'run-analysis', 'run-estimate', 'support-period', 'support-find', 'support-consult',
+            'external-global-table', 'external-month-table', 'support-map', 'scatter-chart', 'rama-chart',
+        )
+        for control_id in required_controls:
+            with self.subTest(control=control_id):
+                self.assertIn(control_id, parser.elements)
+        js = (Path(__file__).resolve().parent / 'static' / 'app.js').read_text(encoding='utf-8')
+        for target in main_views:
+            self.assertIn(f"'{target}'", js)
+        self.assertIn("if(name==='metrics'){loadEvaluation();loadParticleEvaluation();}", js)
+        self.assertIn("if(name==='support'){supportResize();loadSupport();loadRamaAvailability();}", js)
+        self.assertIn("$('tab-explorer').onclick=()=>showTab('explorer')", js)
+        self.assertIn("$('tab-analysis').onclick=()=>showTab('analysis')", js)
+        self.assertIn("['explorer-pollutant','explorer-date','explorer-hour']", js)
+        self.assertIn("$(id).onchange=loadGeoMap", js)
+        self.assertIn("$('explorer-station').onchange=renderGeoMap", js)
+        self.assertIn("$('explorer-municipality').onchange=renderGeoMap", js)
+        self.assertIn("$('geo-display-mode').onchange=renderGeoMap", js)
+        self.assertIn("/api/rama/availability?", js)
+        self.assertIn("function populateSupportPeriods()", js)
+        self.assertIn("Año 2023','year'", js)
+        self.assertIn("function populateLegacySupportPeriods(meta)", js)
+        self.assertIn("SINAICA del 1–7 de julio de 2023", html)
+        self.assertIn("$('tab-metrics').onclick=()=>showTab('metrics')", js)
+        self.assertIn("$('tab-support').onclick=()=>showTab('support')", js)
+        self.assertIn("$('run-analysis').onclick=runRamaAnalysis", js)
+        self.assertIn("$('run-estimate').onclick=runParticleEstimate", js)
+        self.assertIn("$('support-period').onchange=loadSupport", js)
+        self.assertIn("$('support-find').onclick", js)
+        self.assertIn("$('support-consult').onclick", js)
+        self.assertIn("window.addEventListener('resize'", js)
+        self.assertIn('drawRamaChart();drawScatterChart();', js)
+
+    def test_removed_redundant_copy_stays_out_of_explorer(self):
+        html = (Path(__file__).resolve().parent / "static" / "index.html").read_text(encoding="utf-8")
+        for phrase in (
+            "Explora observaciones RAMA 2023, estaciones con ubicación respaldada",
+            "Mediciones observadas y estimaciones experimentales en estaciones con ubicación respaldada",
+            "Índice AIRE Y SALUD: no evaluable.",
+            "AirGeoMX · consulta local. RAMA 2023 y las bases previas se conservan",
+            "Atención:",
+        ):
+            with self.subTest(phrase=phrase):
+                self.assertNotIn(phrase, html)
+
+    def test_explorer_uses_fixed_level_metadata_and_hides_redundant_model_panel(self):
+        root = Path(__file__).resolve().parent
+        html = (root / "static" / "index.html").read_text(encoding="utf-8")
+        js = (root / "static" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("geo-model-detail", html + js)
+        self.assertIn("concentrationLevel", js)
+        self.assertIn("observed_level", js)
+        self.assertIn("estimate_level", js)
+        self.assertIn("NOM-172-SEMARNAT-2019", html)
+        config = json.loads((root / "config" / "niveles_concentracion_rama_2023.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(config["levels"]), {"O3", "CO", "NO2", "SO2", "PM2.5", "PM10"})
 
     def test_saved_predictions_across_months_and_zones(self):
         for month, code, day, hour in [(1,'MER','2023-01-01',0), (4,'AJM','2023-04-01',0),

@@ -1,7 +1,0 @@
-Ridge ponderado: mu=3 sd=2.2360679774997898 intercepto=4 beta=1.1180339887498949
-Truncamiento negativo: 1
-Empate lambda: 1
-Faltante: 1
-Exclusion anidada: 1
-Cambio de donantes: objetivo=ACO fecha=2023-01-01 hora=0 retirado=LLA antes=LLA;SAG;MON;VIF;TIZ despues=SAG;MON;VIF;TIZ;LPR
-Faltante: CHO 2023-01-01 0

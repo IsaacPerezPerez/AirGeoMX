@@ -1,0 +1,1094 @@
+{
+  "delivery": "AirGeoMX_Entrega_Final_v8.zip",
+  "archive_sha256": "399820ddcd9de0e4566f34f68facac67fc6f8de3f43dd864b0431b39e53c8284",
+  "source_files": [
+    {
+      "path": "AirGeoMX_Multisitio_Local_Ejecucion_v1/modelos.py",
+      "size_bytes": 2445,
+      "sha256": "e2766ef196cb616072a32bcf1fbba7898b1de4f16c30467a314fa92e489bd55c"
+    },
+    {
+      "path": "AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reglas_comparacion_v1.json",
+      "size_bytes": 1410,
+      "sha256": "1db6eaa273852d483d93f64c014fdb5ab65ecc4914a57f3dca668b8f3c8b9737"
+    },
+    {
+      "path": "AirGeoMX_Multisitio_Local_Ejecucion_v1/protocolo/reproducir_geometria.py",
+      "size_bytes": 12134,
+      "sha256": "e6eece22fff509d9c5a7f8db5d0a40175befab06fb44b449c14be4571894e160"
+    },
+    {
+      "path": "AirGeoMX_Viabilidad_Anual_2023_v1/resultados/malla_2km.csv",
+      "size_bytes": 203784,
+      "sha256": "2a60000638b4383f96e99d68ba90af0036cad90c8a3cb3fd92ea10500d635669"
+    },
+    {
+      "path": "app_zmvm/data.py",
+      "size_bytes": 7809,
+      "sha256": "38f43db53a89bedcb184bcd2801fb8ab315f3f0f491f99c956a26459fadc693b"
+    },
+    {
+      "path": "app_zmvm_anual/audit_external_coverage.py",
+      "size_bytes": 4481,
+      "sha256": "808c8c854b0b56af7990b4a842894bdbdb48fa49da6f480a21dd2daa5370f9fe"
+    },
+    {
+      "path": "app_zmvm_anual/data.py",
+      "size_bytes": 33622,
+      "sha256": "8d4f9f9e7d169315e58f33347f08806ac69459c62b167af4d4175ee4a366fd72"
+    },
+    {
+      "path": "app_zmvm_anual/iniciar_windows.bat",
+      "size_bytes": 2907,
+      "sha256": "3948530f67380cd83ded4f13ff28fc29d0c52e48712ce2042c2d4aef2d4565d8"
+    },
+    {
+      "path": "app_zmvm_anual/preparar_indice.py",
+      "size_bytes": 2990,
+      "sha256": "968788300c63ddc871ed1f9df66b4314e9f0e2e5cf022ee7a7d1adc19ee48fa3"
+    },
+    {
+      "path": "app_zmvm_anual/requirements.txt",
+      "size_bytes": 170,
+      "sha256": "0be8ee2d3d7e6fa8bfd60ef05b85e3e482aace84bdc14356904267491d541f97"
+    },
+    {
+      "path": "app_zmvm_anual/test_academic_audit.py",
+      "size_bytes": 7022,
+      "sha256": "4f54a483eae0591326d6307668536ad0bfb2afe8f16c01d8516d2b608c367f6a"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/config/hash_preseleccion_congelada.json",
+      "size_bytes": 126,
+      "sha256": "53b187bec3e345d7ae46848857a7c70f90693ac974db67dc49ccaba7d843f544"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/config/preseleccion_congelada.json",
+      "size_bytes": 6224,
+      "sha256": "27ec6d200db43283942a11c0318a1a21612f268e3102c1f2c8831055007a322e"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/config/soporte_estaciones_externas_2023.json",
+      "size_bytes": 4971,
+      "sha256": "2b7abd25959ea74bcf9cd638bf4163b1543c16f3f85a04d3de502c327eb60b66"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/documentacion/INFORME_VALIDACION_EXTERNOS_2022_2023.md",
+      "size_bytes": 14489,
+      "sha256": "3037e482158718eca03ee8d3cc1bd67a7118ca655e8a796aece35f6635082f37"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/error_mensual_validacion_PM10.png",
+      "size_bytes": 46508,
+      "sha256": "1e0319c39dafbe3fe2dc0d3a4d9bfe260e5c3c2c0e34dc34bb36682ede0eefdc"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/error_mensual_validacion_PM25.png",
+      "size_bytes": 50228,
+      "sha256": "1433dfe16c1f3d95cec24b70ae7ac8dd543baf09a6403a61da0e688cea6a7cf6"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/mae_mensual_externo_2023_PM10.png",
+      "size_bytes": 115740,
+      "sha256": "84ac7b95f69f1c8c7d799c6f9102b7ae3dded8f4dc6d89f6ec39e404105a076d"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/mae_mensual_externo_2023_PM25.png",
+      "size_bytes": 97778,
+      "sha256": "5704e6a2a777aa9d36982dbb3e32b1c8b3b5e5c471ec6f375b9d0741954100e9"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/observado_estimado_externo_2023_PM10.png",
+      "size_bytes": 105041,
+      "sha256": "61751391468f754a8fa8f0a82c16a5a3c0733867757dd6041480d7793e668904"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/observado_estimado_externo_2023_PM25.png",
+      "size_bytes": 122864,
+      "sha256": "362bb0c19462ffc31d890fbd2a8bc75771fc0cbb4dbec7dc25c5d930f06de5aa"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/seleccion_validacion_PM10.png",
+      "size_bytes": 81300,
+      "sha256": "65da55eb8ec498bf6e34452286bf2088bc323529fac3bf82abd83e43d434fd2c"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/graficas/seleccion_validacion_PM25.png",
+      "size_bytes": 77962,
+      "sha256": "8c934d2cb5f874c1c86f4babb266eacc853144f6fb374363f3ac9eea0a13d251"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/configuracion_seleccionada_PM10.json",
+      "size_bytes": 2495,
+      "sha256": "6ac49cdf563d81909e3362c60609efa13df96d51287ddc37b0f9b5e7f5a63730"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/configuracion_seleccionada_PM25.json",
+      "size_bytes": 2493,
+      "sha256": "b6f5e1adec9939a9aa69c328542adeec3d5f169858c9b71c3fbeea734a90097d"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/hashes_modelos_congelados.json",
+      "size_bytes": 1238,
+      "sha256": "4b7ddd6ddd1450c82f44a5f0d5a6f5b8d88b2904eae28fb71dbbeb5806a46c6d"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/reproducir_modelos_preparados.ps1",
+      "size_bytes": 2092,
+      "sha256": "3bcd19e8c2d8cfbc894bfe9736ab459994952d170c16fd656739dddc5e367ae9"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/requirements-lock.txt",
+      "size_bytes": 415,
+      "sha256": "dcbe754133e6077efcede9a1ad626ec42dcad0b8f73ba75ea75974ba32a1dd0f"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/casos_co_negativo_externo_2023.csv",
+      "size_bytes": 1191,
+      "sha256": "0b8d8fe84dc251eec7b7dcb47ecb1e506c9ab041764d6e89e09a507cbc1cccba"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/cobertura_abstenciones_externas_2023.csv",
+      "size_bytes": 356,
+      "sha256": "8d7d4ee983bc0792a6f48742223a0e78bc16c45ea7c853b6d6b8c6898761cf46"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/comparacion_AB_C_externa_2023.csv",
+      "size_bytes": 861,
+      "sha256": "a9fbd355d3a13e70eb4f868bcc53bfd68970b037d9f94a581d185264a1c978b6"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/comparacion_AB_C_validacion_2022.csv",
+      "size_bytes": 757,
+      "sha256": "e265f9004a6ed082bc32f80308076318dc1219d8922f779395b4d47050d335c3"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/estimaciones_negativas_externas_2023.csv",
+      "size_bytes": 24943,
+      "sha256": "38ea0c9820b80dacbea330747e8b24add9a66dd3945009efc7c0a25ab6ce28f9"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/manifiesto_evaluacion_externa_2023.json",
+      "size_bytes": 2484,
+      "sha256": "1139d5fa1da82eadc546a9fe0179caf76bb7fae66dddfbf8954b6b9f5e4ff33d"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/mejora_incremental_gases_validacion_2022.csv",
+      "size_bytes": 570,
+      "sha256": "689cb9c40b08cede223a713d35b5a7a65613092912863bca194818d718f65a4f"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_concentraciones_altas.csv",
+      "size_bytes": 1598,
+      "sha256": "75fcb8dfe4cfb8380e09a567495a999824a7a8fd95ab4368ec49c903a4782665"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_globales.csv",
+      "size_bytes": 1615,
+      "sha256": "3df418ea8ce6e3a2f1aa1bfde025b53fcbcbebad9a113a6f49a221e1517ce0b2"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_por_estacion.csv",
+      "size_bytes": 28036,
+      "sha256": "578bf8711224dc67fb4cb37209639d1f527bf658c85df961052e24b5b6cddc70"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_externas_2023_por_mes.csv",
+      "size_bytes": 17988,
+      "sha256": "797ac03e630d2ad0af2294f72d006a5f3674a7a68426e36c0f9a955f2acf802a"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_concentraciones_altas.csv",
+      "size_bytes": 6449,
+      "sha256": "addda5f4cea066caddd38b95429c5f18e40b4e2520dc5acfbf8884e223b9ad23"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_globales.csv",
+      "size_bytes": 6514,
+      "sha256": "0ac5fec60ff304f1949e524992afd0890dbfa1c7af2fbc02e55f9d24929bdcad"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_por_estacion.csv",
+      "size_bytes": 48493,
+      "sha256": "7feb1a7a7734c4ab72491fbda8777f8ab0ffecb5edeb627b33d3bd4095fb4b45"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/metricas_validacion_2022_por_mes.csv",
+      "size_bytes": 19526,
+      "sha256": "7eeb97397c3a248d4b67dbfb48c480bfc188a0335de6d9540cac35ae31699b3c"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/resumen_estimaciones_negativas_externas_2023.csv",
+      "size_bytes": 488,
+      "sha256": "a8fed0dac0fd9fbd7147a1cde74fff3aef1f023cb2c8a8d0b490084157c651ee"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/seleccion_validacion_2022.json",
+      "size_bytes": 2423,
+      "sha256": "2ddcd67c0dcfd1a225738cfc2882dd46a3a047bafff9d6954e80273c6a61e08d"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/scripts/demo_adapter_prediction.py",
+      "size_bytes": 1586,
+      "sha256": "dc2716e3df5b5312da22459f892449ea6e793567e8aa8a4a6c49479ddd1d6a1c"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/scripts/evaluate_external_2023.py",
+      "size_bytes": 17647,
+      "sha256": "5618fc4ca384732e2d2add0c5d515e7345fbbe5dae171bcc5ceb3005ae752e12"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/scripts/freeze_experiment.py",
+      "size_bytes": 7736,
+      "sha256": "2542e15a47a5c691861be48f80affbc3a0dc711da930a97632c4cc7d5a795697"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/scripts/model_utils.py",
+      "size_bytes": 5719,
+      "sha256": "fe054bd0a2476c423db80c1917b8e5ef63c7439a3f7181da885780c1c12f6e5c"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/scripts/train_select_2022.py",
+      "size_bytes": 21501,
+      "sha256": "fd8388484a82a52ccccd9fc52c35680def41d99d638c525a7ece2df6e99b5394"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/src/estimacion_experimental.py",
+      "size_bytes": 6584,
+      "sha256": "d314b52cbc842519b413af46f5bdabbb60cd668cc5b02c08db7a1cd97244f8d4"
+    },
+    {
+      "path": "diagnostico_red_anual_2023/configuracion_red.json",
+      "size_bytes": 3499,
+      "sha256": "848c3b9b40f9c65f1d4a86a04b1d12066c334062c6d6c2f69add4e42d4d557a8"
+    },
+    {
+      "path": "diagnostico_red_anual_2023/decisiones_estaciones.csv",
+      "size_bytes": 43609,
+      "sha256": "f44606308192f9ccaa437c23d15bd68beb711abf4e91c65dcbb4b6b00c78d0a6"
+    },
+    {
+      "path": "diagnostico_red_anual_2023/resumen.json",
+      "size_bytes": 2854,
+      "sha256": "0f7fea16e35230785228d2de066e45f5f5d05b21c32edd4e412909181a41c1e1"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/configuracion_fijada.json",
+      "size_bytes": 10670,
+      "sha256": "44c3b3d654dded07702b834997c360e9073a1e7430f3f5256dbd5e08e19d0f27"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/evaluar.py",
+      "size_bytes": 10150,
+      "sha256": "fca67cc59b72b3cf2c21434bee9a1b4957f2a73072340ebeda7a0e590d711974"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/cobertura_anual.csv",
+      "size_bytes": 4216,
+      "sha256": "f527feeef7ba30ab997df8350e63aaf8e6dc0f5cc6af899ca77c8cb48cd99242"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/cobertura_mensual.csv",
+      "size_bytes": 42555,
+      "sha256": "c1fe93864566b2860a2956320d4a5e90c36b343eb25b61385576defa6ae420bf"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/cobertura_periodos.csv",
+      "size_bytes": 7992,
+      "sha256": "5e2a65316eeadd174da73cd38bfd74f89961dab191d606f63e252a883e52d838"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/metricas_anual.csv",
+      "size_bytes": 6661,
+      "sha256": "b2b9d2bb8542d69fd1100c07b39abe002fd415520be5800c812eb7af7de86277"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/metricas_mensual.csv",
+      "size_bytes": 72080,
+      "sha256": "7856dfc41f0c3263ac6f0a49a3a4c0f1d855b708affc41b323cd944460511447"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/metricas_periodos.csv",
+      "size_bytes": 13084,
+      "sha256": "c4db4d7dbfad6f6a4a91dc934577483144f7a9da6eb9fa574aec2d37730d619a"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/resultados/resumen.json",
+      "size_bytes": 9891,
+      "sha256": "03397135f914badf9ca76e3ee02530871e261d8da8fd2d3c15349c5b01e78120"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/configuracion_experimento.json",
+      "size_bytes": 2197,
+      "sha256": "6b5e9884d25223f6f3c3bdc6550b5004b73fb98291cc31a1165fd5fd335946f3"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/documentacion/EVALUACION_VIABILIDAD_Y_RESULTADOS_PRELIMINARES.md",
+      "size_bytes": 16095,
+      "sha256": "d908a76d0937d214211af6976498acf8cf318efff25ef886343d184028202b33"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/documentacion/REVISION_FUENTES_2026-12-16.md",
+      "size_bytes": 4751,
+      "sha256": "dbb29648e720316bdfdc78a07d6f2a8ebbbcdc820feef1d6a894ee6804b03a02"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/figuras/cobertura_territorial_RAMA_2023.png",
+      "size_bytes": 331178,
+      "sha256": "efe3625bbc64b818d58fd6f9ec630de6ad51b4e41eca8e88c0a61610f5ab6b9e"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/manifiesto_fuentes.json",
+      "size_bytes": 2819,
+      "sha256": "3cd27b01d169d57fe3f3f51010f3ab3c3c9443121a0fc6a2613d3a2757eadd29"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/cobertura_demarcacion_84_2023.csv",
+      "size_bytes": 7551,
+      "sha256": "451240812d4342de67d540171bf9f1baeeefa1ff882ac45520d0ad6a760e7018"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/cobertura_individual_2022.csv",
+      "size_bytes": 39933,
+      "sha256": "920986d1224cf47a28576c768b76156a04002a48c3997dac572c7bf7f88478c0"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/comparacion_3_vs_4_gases_2022.csv",
+      "size_bytes": 8031,
+      "sha256": "e1907960f4cada8219f00ae64629156fdca721531c74f332b0e08d6196c26f15"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/cuantificacion_mejora_disponibilidad_PM_2023.csv",
+      "size_bytes": 648,
+      "sha256": "a69fe3de1475cb686c5002a09263578664f5184a18f96414bfec598ac390501e"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/disponibilidad_anual_contaminante_2023.csv",
+      "size_bytes": 351,
+      "sha256": "1d2b0c7ac1688cc75576114ac24f1ec086ebc6bbcf97dbbc7eb96074c9618752"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/disponibilidad_estacion_contaminante_2023.csv",
+      "size_bytes": 7587,
+      "sha256": "8f4718f487d5480ef4032f803c923d040f2921ce0e8f408b4ea946b98dfca615"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/disponibilidad_mensual_estacion_contaminante_2023.csv",
+      "size_bytes": 74307,
+      "sha256": "b0e9ba7e0a32fbf29ce0e1e02df84e22c7ec3286b3db310c923c730df2062f69"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/disponibilidad_simultanea_predictores_2023.csv",
+      "size_bytes": 341,
+      "sha256": "64c7ae7d837b07908389e0b0ab9b785572ff8de862b584c3b2d944d48b1d2ee9"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/estaciones_georreferenciadas_RAMA_2023.csv",
+      "size_bytes": 3186,
+      "sha256": "657f2a0c3cf4f745a12959c0bce2ccb4b72999a7e8d542550e51185ab7646594"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/estado_fuentes_externas.csv",
+      "size_bytes": 1018,
+      "sha256": "36551723f7c19caf47dd9cf4c8a00a8e69413db9b23bc67a9d40650c82bfe072"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/huecos_con_soporte_gases_2023.csv",
+      "size_bytes": 439,
+      "sha256": "ab1785b6159991f7d80da8cada6eed61c590cfebb2c968ca2449e3d247ec1e9d"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/metricas_comparacion_comun_2022.csv",
+      "size_bytes": 56752,
+      "sha256": "b413133829db256b6ecfeebd1c564d3b9cca28057edea91448b5c98f240d3a53"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/metricas_por_estacion_2022.csv",
+      "size_bytes": 234261,
+      "sha256": "c650b12fbe9e46288173b33d79970b4bab7d4ecc72c9290fe255a8f6fbea9067"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/resumen_ejecutivo.json",
+      "size_bytes": 14166,
+      "sha256": "5191446f932d89d11af4c46bf1908edf3a148e0d29f2d02ab9c5b74279c88833"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/soporte_espacial_validacion_2022.csv",
+      "size_bytes": 495,
+      "sha256": "4521983ab21d5b4152b345189d40b0fdbb61131ef1ad7652d4a8b1b77434149c"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/soporte_por_estacion_2022.csv",
+      "size_bytes": 1753,
+      "sha256": "ebac2e6c2c212ffa20834166dc64dce913c3f6880781ec8e8f3fc0b46a3e2b1b"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/run_experiments.py",
+      "size_bytes": 27207,
+      "sha256": "9bd972caa31e5cac3ca1e10213096aee2141d05d9dd156dca8c0b0a1a4db3d9e"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/SHA256_RESULTADOS.csv",
+      "size_bytes": 3149,
+      "sha256": "d12708e6701a5d4eb993fa0cbb11a5610f395d026e44db0672ad93fd8176ffc1"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/audit_rama_ampliada.py",
+      "size_bytes": 38157,
+      "sha256": "58d63992005c8caac1214af428a50f9d9f8afe277c899744fae4f2bd84e4fe91"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/finalize_hybrid_policy.py",
+      "size_bytes": 14323,
+      "sha256": "e288d61fe245fe680110acf0dcded4de4866e269bc652c4d5a5710382fbb4527"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/forward_temporal_validation.py",
+      "size_bytes": 9918,
+      "sha256": "9e8d74b754ed279dccf4259e70e402ce13e25ebf4146503c96611f5450aea01a"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/PROTOCOLO_PREESPECIFICADO.md",
+      "size_bytes": 4873,
+      "sha256": "362f9f797997c6d0586a64518c1435964ca00f7b06545edb20b44e770237cf8a"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/auditoria_fuentes_RAMA_REDmet.csv",
+      "size_bytes": 1549,
+      "sha256": "918a0aa70da73e7c5aed36d0bc7c78bedef02fd0e47837189bb72ce7bd5edcd3"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/cobertura_candidatos_2022.csv",
+      "size_bytes": 6118,
+      "sha256": "4296ab8f30a316f0a7888f7724b53c2336cd809adb9c196ac3356814ade4d96b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/cobertura_hibrido_sin_meteo_2023.csv",
+      "size_bytes": 550,
+      "sha256": "6fca2cd5fed97e05026ae9cf949a2d42070d76e5581c9320672373868be2f121"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/cobertura_y_huecos_2023.csv",
+      "size_bytes": 1764,
+      "sha256": "ac31dce1c92b98254a291dcaae01cdde9b1665c905b541a13ce4d0a348206bca"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/entrenamiento_candidatos_2022.csv",
+      "size_bytes": 1226,
+      "sha256": "e497c28903b581d1a0228bb908bd9177ed34eb785dee4b41a45326a9596d6ff5"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/manifiesto_modelos_experimentales.json",
+      "size_bytes": 2958,
+      "sha256": "b2a26e1a022def01a150bfacba31d8afb6e56ab5b55f34a5558616078ae1dae0"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_candidatas_2023_una_vez.csv",
+      "size_bytes": 3907,
+      "sha256": "9a495ff86745c5a64319ee5895a43e9bf3ba17856b8244d77f134994ead1548c"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_candidatos_2022.csv",
+      "size_bytes": 29297,
+      "sha256": "ef4ed0fd79018c90f7f5836275a1b8c6a701675145ee214dd20b8e2e2c2f3702"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_externas_2023_suplementarias.csv",
+      "size_bytes": 2999,
+      "sha256": "f32196105469d839269cc317c2fed0094973f5a41c57f195dd3762fb63fdc319"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_hibrido_sin_meteo_2022.csv",
+      "size_bytes": 1986,
+      "sha256": "31e8ce53c1d0a405cc91b5208a0959b627dae0c99249d23dc3e629735432a84a"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_hibrido_sin_meteo_2023_una_vez.csv",
+      "size_bytes": 1164,
+      "sha256": "a7e2aec53e6a94f7e259df64c9a9ad16974723dfd27e91c556efd5079330dded"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/metricas_por_estacion_2022.csv",
+      "size_bytes": 54059,
+      "sha256": "66637c4071a278b426697ddf347fd6e0b7df41616e8051e2e7820b5783e17f76"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/seleccion_hibrido_2022.json",
+      "size_bytes": 609,
+      "sha256": "066e6781b3bbeb0a5c235fddc54cdb32a597dea85deb7b71e5e00e415fd5072c"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/seleccion_hibrido_sin_meteo_2022.json",
+      "size_bytes": 4442,
+      "sha256": "9c341d744bb1169c1fecf145adb7072777195f1d4e886e5693cc242e7aa43dee"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/SHA256_RESULTADOS.csv",
+      "size_bytes": 2432,
+      "sha256": "363371751a31bc6d0a3671b6c9c8ac2ef16f1888a28246be81b6d7595083e68b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/validacion_temporal_forward_2022.csv",
+      "size_bytes": 3275,
+      "sha256": "305be5c6e14991c9f7acf4c00e9b6405fcf0e2a68b20b2507c216ff7242bf371"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/validacion_temporal_origen_movil_2022.csv",
+      "size_bytes": 10507,
+      "sha256": "97295a679189f2df4073e1ac269fc6a6b80aec98adfce1755ac7f1bf2b0af709"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/rolling_temporal_validation.py",
+      "size_bytes": 8952,
+      "sha256": "077a408fe260d007dd08305ddd76143940cc9f831bfc7ffba852771a6f729c38"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/run_hybrid_experiment.py",
+      "size_bytes": 34521,
+      "sha256": "8e3fc572cad2c00cde15b18bde51d482f8e5df33e1f81dc43e69ce08d32b8b7a"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/score_external_once.py",
+      "size_bytes": 8381,
+      "sha256": "6a1191d55f965dfec3c9b664132414c5711e149a8f7b0484cbfda9135c950dfd"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/auditoria_archivos_xls.csv",
+      "size_bytes": 2067,
+      "sha256": "019399438fe9a90b3f1d626e4d65ef7d664c90f9d7d0370f73ab4836bee4c21d"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/cobertura_demarcacion_por_variable.csv",
+      "size_bytes": 44734,
+      "sha256": "c2d452e710f80a85f4cda6ba366dce1acaeadd8223f3d6432f01f1d1f0cb870f"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/cobertura_modelos_expandida_2022.csv",
+      "size_bytes": 85993,
+      "sha256": "383739bdb41b2804b586de4b42b92f9354ef5cdfb3db8481c9150be64fa3a083"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/comparacion_pareada_IDW_2022.csv",
+      "size_bytes": 376905,
+      "sha256": "02d8759bb231765dadf0ef93f8296ebea5beda7c998de3883f4459c944ff3c7d"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/correlaciones_pearson_spearman.csv",
+      "size_bytes": 8354,
+      "sha256": "4f0998986cd5e562f59e67789b63ef32ee4bbba293d142d35260719fe48bd5bd"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/disponibilidad_anual_9_variables.csv",
+      "size_bytes": 1847,
+      "sha256": "b2d276b25797330172b889599a5d605c74446722b8206b8bb91ff8695fe21efc"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/disponibilidad_estacion_variable.csv",
+      "size_bytes": 24279,
+      "sha256": "ecd4141e46e2c5e611941ab4f1dabc00302f2aff512bdc49b06e4e9be5b0b268"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/disponibilidad_mensual_estacion_variable.csv",
+      "size_bytes": 275853,
+      "sha256": "56ac4b090db587787b7082c819484765ecab4fc8eb53d144ca64bccbc5470d23"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/disponibilidad_simultanea_candidatos.csv",
+      "size_bytes": 10001,
+      "sha256": "fc5f867a6ddab1ee479138f047fa64b4028f09a11f8644671b5cbdd3c6180f08"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/identidades_por_estacion.csv",
+      "size_bytes": 5104,
+      "sha256": "2813e9ad104b751b18aac94c49ffc37fda82f7698c46823dc100e71827803c45"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/identidades_y_circularidad.csv",
+      "size_bytes": 935,
+      "sha256": "63647cbabb5e5d777edbe1e4b038ef17d24f0cc527c75f33c2679310d8a1526c"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/manifiesto_experimento.json",
+      "size_bytes": 5634,
+      "sha256": "a161adfcf23e3849e8bbf2610947316970f379f6a30784b1ed53ddbb3f90179b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/metricas_modelos_expandida_2022.csv",
+      "size_bytes": 208571,
+      "sha256": "1b3688d424ea5c1e13d9948f952a9e4cc2f46e8eaa7ad57422482f7cae795f8b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/metricas_por_estacion_modelos_expandida_2022.csv",
+      "size_bytes": 956685,
+      "sha256": "8957d64074b40a0db2fd0ae90b07d2410773fda063109e16c945c43e2ab94276"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/resumen_temporal_mensual_horario.csv",
+      "size_bytes": 39952,
+      "sha256": "0700492cce9602a8fc55b2bdf46259e8f75a90919a1462e0e2af83febca7aacb"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/SHA256_RESULTADOS.csv",
+      "size_bytes": 1874,
+      "sha256": "d93584b73f7da0117db717e546bc6c221531b289dbffdc6429ede68df36b5588"
+    },
+    {
+      "path": "INFORME_MEJORA_CIENTIFICA_HIBRIDO_2026-12-16.md",
+      "size_bytes": 14118,
+      "sha256": "a15996c07124dd5bc731cddd3f2f8109b1b57a653a01f84e120b9f4df02bbadb"
+    },
+    {
+      "path": "app_zmvm_anual/rama_2023.py",
+      "size_bytes": 48356,
+      "sha256": "909a6f66af626d574c775909baa83ca2da2b2db4b7720d9d07a99877ee1e7a15"
+    },
+    {
+      "path": "app_zmvm_anual/server.py",
+      "size_bytes": 9332,
+      "sha256": "b2e9d7eb1bec416fc54c603f7dbf416313d8e5e361fafd75d3b12a8f429d6764"
+    },
+    {
+      "path": "app_zmvm_anual/test_app.py",
+      "size_bytes": 13363,
+      "sha256": "07f24f6ea59668497c89826e516b1f32b9778d4095b785ba260668113fc07cdb"
+    },
+    {
+      "path": "app_zmvm_anual/test_rama_2023.py",
+      "size_bytes": 19556,
+      "sha256": "f2688125952a7074745c0f0a66bf0dfbaa26402b7d5dee8547e4c3c20704444f"
+    },
+    {
+      "path": "app_zmvm_anual/static/index.html",
+      "size_bytes": 29059,
+      "sha256": "821e965b2ca47627f6359a86297746e6f027b9c9091d5c8bef52779794350861"
+    },
+    {
+      "path": "app_zmvm_anual/static/app.js",
+      "size_bytes": 89266,
+      "sha256": "841717f88e0c3d5af4c40bd7ba93ec521ca4a68de20b330297cc289feab77a2c"
+    },
+    {
+      "path": "app_zmvm_anual/static/style.css",
+      "size_bytes": 33004,
+      "sha256": "f571fecd425251cc648dda2f9be1950a90abadff03f0384d4948869a89d376e3"
+    },
+    {
+      "path": "app_zmvm_anual/config/niveles_concentracion_rama_2023.json",
+      "size_bytes": 959,
+      "sha256": "66894359633969276a671eeb47f161f550d7e714a92f184f449a6c22fa05ac2d"
+    },
+    {
+      "path": "AirGeoMX_Multisitio_Local_Ejecucion_v1/ejecutar.py",
+      "size_bytes": 17572,
+      "sha256": "fcd49f802e7519b755e2fb53bf6f5d60b88d6cbb89d90a4f910b8cc5af11e056"
+    },
+    {
+      "path": "docs/USO_DE_IA.md",
+      "size_bytes": 568,
+      "sha256": "1e65cd8195d6cedb7c981632beb50f85ce8501c1551e6d96a51108a809c61f8b"
+    }
+  ],
+  "local_assets": [
+    {
+      "path": "app_zmvm_anual/mediciones_2023.sqlite",
+      "size_bytes": 12414976,
+      "sha256": "01b48b4e93a28e5b28418eeda1005c0b6aff66c46fb3acc0e2bedcc9c94416a3"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/cobertura_RAMA_2023_por_estacion_variable.csv",
+      "size_bytes": 11357,
+      "sha256": "15d7bf256d03c287555e012573da79fccec2464941bae53be8e0f088524dde05"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/conjunto_externo_2023_claves_PM10.csv",
+      "size_bytes": 2585130,
+      "sha256": "4f9e3c34dcfb04e0a2fc278e8b43ba5f42c68b5629bde68ca1662cee7c55dedb"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/conjunto_externo_2023_claves_PM25.csv",
+      "size_bytes": 2003470,
+      "sha256": "251ea91c201dcf6fe50fd152725b93d49ac40ed17636a6b8017e7417b91314e1"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/estaciones_rama_incluidas.csv",
+      "size_bytes": 18175,
+      "sha256": "94fa0d088a4601a1c5113cb5ecafad1747923fb3094995ddaf5ec970b77c4d4f"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/manifest_preparacion.json",
+      "size_bytes": 14353,
+      "sha256": "bedd038fde38e9aa07f3c272b237105659a624280eb73e7bd8b78e0578c13a75"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/rama_2022_desarrollo.csv",
+      "size_bytes": 47657896,
+      "sha256": "bfd803df762f71fdb4be7f24b76a6a76791d608641c493a82c4f23fb5e8e1d59"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/rama_2023_externo.csv",
+      "size_bytes": 88952510,
+      "sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/datos/soporte_comun_RAMA_2023_por_estacion.csv",
+      "size_bytes": 2002,
+      "sha256": "b0b4787fa0080a3a6ab2acc4fdfea95fa816ea2d04b485c25120ca05515b8670"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM10_linear_A_gases.joblib",
+      "size_bytes": 4766,
+      "sha256": "0ff6ba1aa06cdb7bf70038d7b049601c82bde6f5f1a493958e67fd4743f083bb"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM10_linear_B_time_space_station.joblib",
+      "size_bytes": 5585,
+      "sha256": "ac534c7f3712668fe28c124ddb4be2929a3cca4041483592b35c3db3026131e3"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM10_linear_C_gases_time_space_station.joblib",
+      "size_bytes": 5783,
+      "sha256": "61b5e7278352a2e665ea9ec78d0ee24c480b7f923f1a45fec6026b7672978df8"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM25_linear_A_gases.joblib",
+      "size_bytes": 4027,
+      "sha256": "868946798fb519c9c4d772e40f403a873aac4a5d6d3cb00b29b541ebbc382192"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM25_linear_B_time_space_station.joblib",
+      "size_bytes": 4722,
+      "sha256": "d00b41b5adc5364823f636e51734d230a9483725bcd561a7ec001ed4600a67cb"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/ablacion_PM25_linear_C_gases_time_space_station.joblib",
+      "size_bytes": 4905,
+      "sha256": "ed819c8eccb3292da481546f50a4ae22f6b0d51402f7e87f87f7ad6985e284e8"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/modelo_seleccionado_PM10_2022_2023.joblib",
+      "size_bytes": 5777,
+      "sha256": "091d947a48088cfe7d43fff410a31f05f6cd248523019cb8cc2f557f844928f6"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/modelos/modelo_seleccionado_PM25_2022_2023.joblib",
+      "size_bytes": 4901,
+      "sha256": "f0c9caf5f7f7073c873aad51c5434d3c483dbe3864a9d4511adb9a3797608bd1"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/originales/23RAMA.zip",
+      "size_bytes": 3146826,
+      "sha256": "3e1cd7799a2f5d7c571455c2f10cc1eeca50558c046c93da3ef254bc5f4dc847"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/predicciones_externas_2023.csv",
+      "size_bytes": 125761410,
+      "sha256": "279ceffe2a47b2dfa935ad91ce070c52799c87a2cbec06bef03c9275c5a745a4"
+    },
+    {
+      "path": "desarrollo_modelo_particulas_2022_2023_2026-12-10/resultados/predicciones_validacion_2022.csv",
+      "size_bytes": 51192859,
+      "sha256": "35efbbd90813a6e3fa8ca9c4a926055135f9ba5b34a62eb542d846cc20ee5440"
+    },
+    {
+      "path": "diagnostico_red_anual_2023/soporte_punto_mes.csv",
+      "size_bytes": 4249216,
+      "sha256": "3e0c28bd4a3f4009b8178317e8d8b940cd9ce39f94d4f82d3191107d44e45bcc"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-01/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "16e17824dbc1b3682673ea0915d122138918385ab1353b9c07e0eb43c9582389"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-01/predicciones.csv",
+      "size_bytes": 39127153,
+      "sha256": "b1fcedd7464d274d4583e0dcd02acafc87b9a59c366e372db89722fe1590fdf1"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-02/manifiesto.json",
+      "size_bytes": 373,
+      "sha256": "b734b05d1a8a91760a19b4b320d99e2800470d28006073e2f67e288642528dc5"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-02/predicciones.csv",
+      "size_bytes": 35443507,
+      "sha256": "6bdf984a389e508e90f2aec162150f1dee41f08574858587dd30311ee5d8c670"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-03/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "5fc9a9af0a44a4f418e3e10c1a1ddbcf843914dace1e46c48c3a7d742da03603"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-03/predicciones.csv",
+      "size_bytes": 39070058,
+      "sha256": "d9e78f04b180a91e9dd84ebceb2ff724b6d05e741cbe1dbf4881c0a06e14e180"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-04/manifiesto.json",
+      "size_bytes": 373,
+      "sha256": "c760687bef9bf59d70b5dd210d19da90a0db5f43b57bc4dc813dd75e3d681e62"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-04/predicciones.csv",
+      "size_bytes": 36870460,
+      "sha256": "472c0efdc13d1ef1dbecfc545829a49dc8fe32372401555a71fb0796b9c599f2"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-05/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "1d41ba7f8b9eebc62275b6208ce1038ec24dec3215f9e4298911ff260b4314d2"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-05/predicciones.csv",
+      "size_bytes": 37177813,
+      "sha256": "029173446ce4bd6ac4eb651d3d20ebacaa507681480bbfa68d9ae2fb330d69a9"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-06/manifiesto.json",
+      "size_bytes": 373,
+      "sha256": "7b130eb4c020cd9e21ea6df28bc1312180e67bd9e3bca54024bcbc0c1f16935d"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-06/predicciones.csv",
+      "size_bytes": 36050441,
+      "sha256": "c9c7db1d225b22531bf72832a2dd269c41cfa8b69c8d0211764b3dccf575a47e"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-07/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "329e9a20b3b1c2656f8da8fc868219168c61ca1463ed112277e7f8559bd85a9d"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-07/predicciones.csv",
+      "size_bytes": 37844468,
+      "sha256": "d3c515af0f72dca19d529dfdb60d0b9c98766bff2cb4c6419ae8c87fd48fb90e"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-08/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "75df8e625c67d32846fde0ad0f27f283d317b30e7115c1bde92835b0fd6e4b7e"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-08/predicciones.csv",
+      "size_bytes": 37698592,
+      "sha256": "356f57d31cf23b9d3e11b69e7caa7bce2333fbb2c43a7a3f371bc70903f2c872"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-09/manifiesto.json",
+      "size_bytes": 374,
+      "sha256": "0fee674ea44ca1df5c5d380598025a7902ad753166b01266100fab05c2fe0a28"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-09/predicciones.csv",
+      "size_bytes": 36735222,
+      "sha256": "6c7d160dcd5eed77d4b82307a63366d9de20ede35398b24a08be73c1e79ef75a"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-10/manifiesto.json",
+      "size_bytes": 373,
+      "sha256": "2a4b9126e3b6b3b6706a1b4d3594b2a1f572c212d25cc4bef2d853ab8580f975"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-10/predicciones.csv",
+      "size_bytes": 38889636,
+      "sha256": "6da2e5a5a15db5dd934370007f54807a4cc9ea5b15e74003ec1605e8a40ea0a0"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-11/manifiesto.json",
+      "size_bytes": 372,
+      "sha256": "639fba3e518b0887308f755592ec048a119a8f9ba8c53bad7b4fc3721c3640a2"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-11/predicciones.csv",
+      "size_bytes": 38112925,
+      "sha256": "d3580f14f17a108bc2c607f8c99b0592bea51650e64244b610166eb12d56c836"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-12/manifiesto.json",
+      "size_bytes": 372,
+      "sha256": "a09f9d0840549ac331c54f2eb88bcda9e61d19e99f837aa1998f9dbf086f4cd6"
+    },
+    {
+      "path": "evaluacion_anual_o3_2023_v1/bloques/2023-12/predicciones.csv",
+      "size_bytes": 38313937,
+      "sha256": "c5d2e06052e589632a8430623be4160a6c20ff6695965725aa788497fc033cc5"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/originales/22RAMA.zip",
+      "size_bytes": 3237232,
+      "sha256": "058ce560e5a99b535786d42392731c62c9be6f7805d462d0a02b70bb38b864f1"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/originales/23RAMA.zip",
+      "size_bytes": 3146826,
+      "sha256": "3e1cd7799a2f5d7c571455c2f10cc1eeca50558c046c93da3ef254bc5f4dc847"
+    },
+    {
+      "path": "evaluacion_espaciotemporal_viabilidad_2026-12-16_v1/resultados/predicciones_casos_comunes_2022.csv.gz",
+      "size_bytes": 36449911,
+      "sha256": "69e16d79d5a98436248e184ebf72283b925f33a57f18d9bb0a612907ddceb64b"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_244_CO_2023-07-01_07.json",
+      "size_bytes": 22625,
+      "sha256": "87eb552ceb476557e6b3fe4288772887afe580c5ad0339cb605a7b4a96de2ccf"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_252_CO_2023-07-01_07.json",
+      "size_bytes": 22726,
+      "sha256": "ee755fdc6301c0e037b9b8daec768433c1ab0fc9031146393135d3ee102dcaf5"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_256_CO_2023-07-01_07.json",
+      "size_bytes": 22610,
+      "sha256": "6122c313d8e49e01b44b03337e8bd23a5fc232fe4945683df52dfa977b12ae40"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_258_CO_2023-07-01_07.json",
+      "size_bytes": 22646,
+      "sha256": "3d48acea5a1a38f6ddcbe0eec763ecc07815fca1a2b53ddb70f07d43f6a6b79f"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_263_CO_2023-07-01_07.json",
+      "size_bytes": 22764,
+      "sha256": "f5e3925de48ad231fad8f29b9dd31fa5738157a48dd4b491a39e6724bc6253b3"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/CO/SINAICA_validado_268_CO_2023-07-01_07.json",
+      "size_bytes": 22436,
+      "sha256": "2aee55dd909de4250a6ccf62bfc098e3477057e6dd757b5579a0a8a629e2b6ab"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_244_NO2_2023-07-01_07.json",
+      "size_bytes": 23299,
+      "sha256": "232916e7fc8deafff66f0bc03742f9d0cb41a6ffbf3ed7741a3aae5dda50506b"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_252_NO2_2023-07-01_07.json",
+      "size_bytes": 23390,
+      "sha256": "02fea11a8773602b814646cf08b55a2ececf36e741e26ddb3ab87a3fe78218cc"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_256_NO2_2023-07-01_07.json",
+      "size_bytes": 23249,
+      "sha256": "2c0511459a7b6a59e653c029a00b6c51db7fdb3cdec492f484bbc57d7d43f173"
+    },
+    {
+      "path": "evidencia_segundo_avance_2026-11-29/originales/NO2/SINAICA_validado_268_NO2_2023-07-01_07.json",
+      "size_bytes": 23108,
+      "sha256": "4498fdcba3741d50fa921001b37754c86006f46a20598af47f3e481cf2ebe420"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_NO_train2022jan_oct19.joblib",
+      "size_bytes": 1761,
+      "sha256": "18b51dbee339898d9d6d1303cea4c0a460eaa56c3bf50dfac49c633122ba496f"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_NOX_train2022jan_oct19.joblib",
+      "size_bytes": 1762,
+      "sha256": "444d4178bf23d1bd46effcfc4c1786b2073c72f5a4bd58d374c775a51961e311"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_other_particle_train2022jan_oct19.joblib",
+      "size_bytes": 1783,
+      "sha256": "221d1d52be33fca8887714e829894f1fe77884f6187788b361d0a623265a5bd4"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_train2022jan_oct19.joblib",
+      "size_bytes": 1762,
+      "sha256": "b1cc8d153f0075ff3b6706583e642b4d5b4885792592d091cea35d2100e88cc4"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM10_gas4_weather_train2022jan_oct19.joblib",
+      "size_bytes": 1977,
+      "sha256": "af1a060e4e9b1ab53df0006df2f3d5c8b63ed02f0938e4e6babab621aaa4e93d"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_NO_train2022jan_oct19.joblib",
+      "size_bytes": 1762,
+      "sha256": "c433b355168d463dfefc9dca7b4656d4885d5fcbc8f1329dc59f8afa86ad2066"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_NOX_train2022jan_oct19.joblib",
+      "size_bytes": 1763,
+      "sha256": "2902447e92137e3bf074782a92f40b86e4f2833f92faa2581ecbd6477723c76b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_other_particle_train2022jan_oct19.joblib",
+      "size_bytes": 1784,
+      "sha256": "bbf2d5ad50a435210d0a0996b39e8974a05b8ade6b07a4b34e5af2de9f7f2cd7"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_train2022jan_oct19.joblib",
+      "size_bytes": 1763,
+      "sha256": "c27f0907576ffeb7c68fab13460c93e5e3e962a0e5efdabdaef8920a30df328e"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/modelos/PM25_gas4_weather_train2022jan_oct19.joblib",
+      "size_bytes": 1978,
+      "sha256": "8c1118bf41908168b07555cb831d817930ebc3c02ab22983d4db1205c5f14c7b"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/comparacion_2023_pareada_modelo_congelado.csv.gz",
+      "size_bytes": 3141559,
+      "sha256": "d8157410f3d2c79cca1de50e3a8f702169c91f02add95f062f2bea29e0e1c39d"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/panel_RAMA_REDMet_2022_32_estaciones.csv.gz",
+      "size_bytes": 6784935,
+      "sha256": "38565b416d4601f7911d3ddc2378a513454f709f77f04fd70a28ce4eca22e9fb"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/panel_RAMA_REDMet_2023_32_estaciones.csv.gz",
+      "size_bytes": 6662746,
+      "sha256": "1332c3f6f5c64e2473b4c523db535061bb66e6148823e9aec5ed1d419bf9afc9"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/predicciones_candidatas_hibridas_2023.csv.gz",
+      "size_bytes": 29208120,
+      "sha256": "58300f99bdc9c85f034198d4771291a46386733b93617a5f5d7f6f67fc6974e3"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/predicciones_hibridas_sin_meteo_2023.csv.gz",
+      "size_bytes": 3256257,
+      "sha256": "5745e0dec619b4c3646b709b204437eb9dc743c04763d28437d6092c9f954a5f"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/modelos_hibridos_v1/resultados/predicciones_validacion_2022.csv.gz",
+      "size_bytes": 7213433,
+      "sha256": "742e9671e0d074aea07f66615987ec779b10540977491d10357619bf053b3176"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/originales_REDMet/22REDMET.zip",
+      "size_bytes": 2163107,
+      "sha256": "57ebf94f88cd326b2e7bb8e9e3b2274b23366773dff40e29d2b11b35c96cd8d8"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/originales_REDMet/23REDMET.zip",
+      "size_bytes": 2125779,
+      "sha256": "a692326c20ad22599975f4a986e2570bfdc96b56c971d734639aac87f32ffcd7"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/rama_2022_32_estaciones_9_variables.csv.gz",
+      "size_bytes": 3243081,
+      "sha256": "13f2718f1d2119cff2a2d5da8094122665295764a6dcac155304d40b29f062f8"
+    },
+    {
+      "path": "fase_ampliacion_RAMA_2022_2023_2026-12-16/resultados/rama_2023_32_estaciones_9_variables.csv.gz",
+      "size_bytes": 3214803,
+      "sha256": "208756dcc6261f414530b1caf6e2052d3963e69bfb684c27500af7b8ac8e1d8c"
+    },
+    {
+      "path": "fuentes_conservadas/metadatos_sinaica.json",
+      "size_bytes": 121070,
+      "sha256": "4f0cfc0516441addb5661230c4e7a0c099d5727069c5f4a559c17a452718fbcb"
+    },
+    {
+      "path": "ZMVM_84_INEGI_2025.geojson",
+      "size_bytes": 2734276,
+      "sha256": "41dcb1108ddf59df49e8ef21e2d03bf3fc5b20a108bb76f8842317f607bca728"
+    }
+  ],
+  "policy": "Source and scientific result bytes are identical to v8. README, execution/data documentation and repository helpers are publication-specific. Data/model assets are supplied separately in the approved ZIP; no retraining required."
+}

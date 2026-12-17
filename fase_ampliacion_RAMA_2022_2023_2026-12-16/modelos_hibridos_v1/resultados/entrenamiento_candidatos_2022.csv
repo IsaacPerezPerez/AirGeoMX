@@ -1,0 +1,11 @@
+﻿target,model,train_rows,train_sites,threshold_p90,features
+PM2.5,gas4,37231,10,35.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM2.5,gas4_NO,33404,9,35.0,O3_ppm|CO_ppm|NO_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM2.5,gas4_NOX,33404,9,35.0,O3_ppm|CO_ppm|NOX_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM2.5,gas4_weather,24081,7,35.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|TMP_C|RH_pct|WSP_m_s|WDR_sin|WDR_cos|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM2.5,gas4_other_particle,24497,7,35.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|PM10_ug_m3|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM10,gas4,41829,12,75.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM10,gas4_NO,41829,12,75.0,O3_ppm|CO_ppm|NO_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM10,gas4_NOX,41829,12,75.0,O3_ppm|CO_ppm|NOX_ppm|SO2_ppm|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM10,gas4_weather,22935,8,75.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|TMP_C|RH_pct|WSP_m_s|WDR_sin|WDR_cos|hour_sin|hour_cos|month_sin|month_cos|lat|lon
+PM10,gas4_other_particle,24497,7,75.0,O3_ppm|CO_ppm|NO2_ppm|SO2_ppm|PM25_ug_m3|hour_sin|hour_cos|month_sin|month_cos|lat|lon

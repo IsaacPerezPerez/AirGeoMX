@@ -1,0 +1,5 @@
+﻿year,relationship,residual_formula,n_same_station_hours,stations,median_residual,mae_abs_residual,p95_abs_residual,max_abs_residual,within_rounding_tolerance_pct,rounding_tolerance,decision
+2022,NOX_vs_NO_plus_NO2,NOX_ppm - NO_ppm - NO2_ppm,169387,24,0.0,0.0002566076499377176,0.0010000000000000009,0.003,84.53128044064775,0.001,no usar como predictor; relación algebraica/circular
+2022,PM10_vs_PM25_plus_PMCO,PM10_ug_m3 - PM25_ug_m3 - PMCO_ug_m3,56706,9,0.0,0.2484922230451804,1.0,1.0,100.0,1.0,no usar como predictor; relación algebraica/circular
+2023,NOX_vs_NO_plus_NO2,NOX_ppm - NO_ppm - NO2_ppm,164116,25,0.0,0.00025985278705306105,0.0010000000000000009,0.0029999999999999957,84.14779789904702,0.001,no usar como predictor; relación algebraica/circular
+2023,PM10_vs_PM25_plus_PMCO,PM10_ug_m3 - PM25_ug_m3 - PMCO_ug_m3,55414,10,0.0,0.2499548850471,1.0,1.0,100.0,1.0,no usar como predictor; relación algebraica/circular

@@ -1,0 +1,85 @@
+﻿cvegeo,demarcation,has_station,station_count,stations,interpretation
+09010,Álvaro Obregón,True,1,PED,station point only; no area-wide concentration attribution
+09002,Azcapotzalco,True,1,CAM,station point only; no area-wide concentration attribution
+09014,Benito Juárez,True,1,BJU,station point only; no area-wide concentration attribution
+09003,Coyoacán,True,2,CCA|UAX,station point only; no area-wide concentration attribution
+09004,Cuajimalpa de Morelos,True,2,CUA|SFE,station point only; no area-wide concentration attribution
+09015,Cuauhtémoc,True,1,HGM,station point only; no area-wide concentration attribution
+09005,Gustavo A. Madero,True,1,GAM,station point only; no area-wide concentration attribution
+09006,Iztacalco,True,1,IZT,station point only; no area-wide concentration attribution
+09007,Iztapalapa,True,2,SAC|UIZ,station point only; no area-wide concentration attribution
+09008,La Magdalena Contreras,False,0,,station point only; no area-wide concentration attribution
+09016,Miguel Hidalgo,True,1,MGH,station point only; no area-wide concentration attribution
+09009,Milpa Alta,False,0,,station point only; no area-wide concentration attribution
+09011,Tláhuac,True,1,TAH,station point only; no area-wide concentration attribution
+09012,Tlalpan,True,2,AJM|AJU,station point only; no area-wide concentration attribution
+09017,Venustiano Carranza,True,1,MER,station point only; no area-wide concentration attribution
+09013,Xochimilco,False,0,,station point only; no area-wide concentration attribution
+15002,Acolman,True,1,ACO,station point only; no area-wide concentration attribution
+15009,Amecameca,False,0,,station point only; no area-wide concentration attribution
+15010,Apaxco,False,0,,station point only; no area-wide concentration attribution
+15011,Atenco,False,0,,station point only; no area-wide concentration attribution
+15013,Atizapán de Zaragoza,True,1,ATI,station point only; no area-wide concentration attribution
+15015,Atlautla,False,0,,station point only; no area-wide concentration attribution
+15016,Axapusco,False,0,,station point only; no area-wide concentration attribution
+15017,Ayapango,False,0,,station point only; no area-wide concentration attribution
+15020,Coacalco de Berriozábal,True,1,VIF,station point only; no area-wide concentration attribution
+15022,Cocotitlán,False,0,,station point only; no area-wide concentration attribution
+15023,Coyotepec,False,0,,station point only; no area-wide concentration attribution
+15024,Cuautitlán,False,0,,station point only; no area-wide concentration attribution
+15121,Cuautitlán Izcalli,True,1,CUT,station point only; no area-wide concentration attribution
+15025,Chalco,True,1,CHO,station point only; no area-wide concentration attribution
+15028,Chiautla,False,0,,station point only; no area-wide concentration attribution
+15029,Chicoloapan,False,0,,station point only; no area-wide concentration attribution
+15030,Chiconcuac,False,0,,station point only; no area-wide concentration attribution
+15031,Chimalhuacán,False,0,,station point only; no area-wide concentration attribution
+15033,Ecatepec de Morelos,True,3,LLA|SAG|XAL,station point only; no area-wide concentration attribution
+15034,Ecatzingo,False,0,,station point only; no area-wide concentration attribution
+15035,Huehuetoca,False,0,,station point only; no area-wide concentration attribution
+15036,Hueypoxtla,False,0,,station point only; no area-wide concentration attribution
+15037,Huixquilucan,False,0,,station point only; no area-wide concentration attribution
+15038,Isidro Fabela,False,0,,station point only; no area-wide concentration attribution
+15039,Ixtapaluca,False,0,,station point only; no area-wide concentration attribution
+15044,Jaltenco,False,0,,station point only; no area-wide concentration attribution
+15046,Jilotzingo,False,0,,station point only; no area-wide concentration attribution
+15050,Juchitepec,False,0,,station point only; no area-wide concentration attribution
+15070,La Paz,False,0,,station point only; no area-wide concentration attribution
+15053,Melchor Ocampo,False,0,,station point only; no area-wide concentration attribution
+15057,Naucalpan de Juárez,True,1,FAC,station point only; no area-wide concentration attribution
+15059,Nextlalpan,False,0,,station point only; no area-wide concentration attribution
+15058,Nezahualcóyotl,True,2,FAR|NEZ,station point only; no area-wide concentration attribution
+15060,Nicolás Romero,False,0,,station point only; no area-wide concentration attribution
+15061,Nopaltepec,False,0,,station point only; no area-wide concentration attribution
+15065,Otumba,False,0,,station point only; no area-wide concentration attribution
+15068,Ozumba,False,0,,station point only; no area-wide concentration attribution
+15069,Papalotla,False,0,,station point only; no area-wide concentration attribution
+15075,San Martín de las Pirámides,False,0,,station point only; no area-wide concentration attribution
+15081,Tecámac,False,0,,station point only; no area-wide concentration attribution
+15083,Temamatla,False,0,,station point only; no area-wide concentration attribution
+15084,Temascalapa,False,0,,station point only; no area-wide concentration attribution
+15089,Tenango del Aire,False,0,,station point only; no area-wide concentration attribution
+15091,Teoloyucan,False,0,,station point only; no area-wide concentration attribution
+15092,Teotihuacán,False,0,,station point only; no area-wide concentration attribution
+15093,Tepetlaoxtoc,False,0,,station point only; no area-wide concentration attribution
+15094,Tepetlixpa,False,0,,station point only; no area-wide concentration attribution
+15095,Tepotzotlán,False,0,,station point only; no area-wide concentration attribution
+15096,Tequixquiac,False,0,,station point only; no area-wide concentration attribution
+15099,Texcoco,True,1,MON,station point only; no area-wide concentration attribution
+15100,Tezoyuca,False,0,,station point only; no area-wide concentration attribution
+15103,Tlalmanalco,False,0,,station point only; no area-wide concentration attribution
+15104,Tlalnepantla de Baz,True,2,LPR|TLA,station point only; no area-wide concentration attribution
+15125,Tonanitla,False,0,,station point only; no area-wide concentration attribution
+15108,Tultepec,False,0,,station point only; no area-wide concentration attribution
+15109,Tultitlán,True,1,TLI,station point only; no area-wide concentration attribution
+15122,Valle de Chalco Solidaridad,False,0,,station point only; no area-wide concentration attribution
+15112,Villa del Carbón,False,0,,station point only; no area-wide concentration attribution
+15120,Zumpango,False,0,,station point only; no area-wide concentration attribution
+13010,Atitalaquia,False,0,,station point only; no area-wide concentration attribution
+13013,Atotonilco de Tula,False,0,,station point only; no area-wide concentration attribution
+13063,Tepeji del Río de Ocampo,False,0,,station point only; no area-wide concentration attribution
+13069,Tizayuca,False,0,,station point only; no area-wide concentration attribution
+13074,Tlaxcoapan,False,0,,station point only; no area-wide concentration attribution
+13075,Tolcayuca,False,0,,station point only; no area-wide concentration attribution
+13076,Tula de Allende,False,0,,station point only; no area-wide concentration attribution
+13066,Villa de Tezontepec,False,0,,station point only; no area-wide concentration attribution
+17009,Huitzilac,False,0,,station point only; no area-wide concentration attribution

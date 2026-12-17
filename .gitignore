@@ -1,61 +1,38 @@
-# Entornos y caches
+# Python and local installation
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
-node_modules/
-# Credenciales y configuracion personal
+wheelhouse/
+*.whl
+# Local assets and heavyweight historical series
+*.zip
+*.7z
+*.gz
+*.joblib
+*.pkl
+*.pickle
+*.sqlite
+*.sqlite3
+*.db
+*.parquet
+**/originales/
+**/originales_REDMet/
+**/datos/
+**/bloques/
+fuentes_conservadas/
+evidencia_segundo_avance_2026-11-29/
+ZMVM_84_INEGI_2025.geojson
+diagnostico_red_anual_2023/soporte_punto_mes.csv
+# Secrets and runtime output
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-*.p12
-*.pfx
-# Datos masivos y salidas regenerables; tablas resumidas en resultados/ se conservan
-/data/raw/
-/data/processed/
-/data/local/
-/originales_anuales/
-/procedencia_privada/
-/backups/
-*.zip
-*.7z
-*.rar
-*.sqlite
-*.sqlite3
-*.db
-*.parquet
-*.arrow
-*.feather
-*.tif
-*.tiff
-*.exe
-*.dll
-*.o
-*.obj
 *.log
-# Originales, bases e índices que deben mantenerse sólo en la copia local
-**/originales_*/
-**/muestra_original/
-**/insumos/
-**/bloques/
-**/checkpoints/
-**/base_o3_20*.csv
-**/mediciones_*.sqlite*
-**/predicciones*.csv
-**/valores_O3_*.bin
-**/mascaras_o3_*.bin
-**/estado_local.json
-**/reproduccion_local/
-ZMVM_84_INEGI_2025.geojson
-**/elevaciones_CEM3_*.csv
-**/elevaciones_CEM3_*.json
-**/ejecucion.txt
-# Escritorio
+*.pid
+*.partial*
 .DS_Store
 Thumbs.db
-desktop.ini

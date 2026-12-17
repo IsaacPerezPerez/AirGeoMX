@@ -1,0 +1,76 @@
+{
+  "experiment_id": "RAMA_spatiotemporal_PM_2022_v1",
+  "dates": {
+    "train": [
+      "2022-01-01",
+      "2022-08-07"
+    ],
+    "temporal_validation": [
+      "2022-08-08",
+      "2022-10-19"
+    ],
+    "prior_2022_test_excluded": [
+      "2022-10-20",
+      "2022-12-31"
+    ]
+  },
+  "holdout_sites": [
+    "ACO",
+    "AJM",
+    "ATI",
+    "BJU",
+    "FAC",
+    "MON",
+    "SAG",
+    "TLI"
+  ],
+  "development_sites": [
+    "AJU",
+    "CAM",
+    "CCA",
+    "CHO",
+    "CUA",
+    "CUT",
+    "FAR",
+    "GAM",
+    "HGM",
+    "IZT",
+    "LLA",
+    "LPR",
+    "MER",
+    "MGH",
+    "NEZ",
+    "PED",
+    "SAC",
+    "SFE",
+    "TAH",
+    "TLA",
+    "UAX",
+    "UIZ",
+    "VIF",
+    "XAL"
+  ],
+  "spatial": {
+    "idw_power": 2,
+    "k": 5,
+    "min_donors": 3,
+    "inside_convex_hull": true,
+    "max_kth_donor_distance_km_p95": 22.65270874833184
+  },
+  "scopes": {
+    "temporal_seen_station": "train Jan-Aug development sites; validate Aug-Oct same sites",
+    "spatial_same_period": "train Jan-Aug development sites; validate held-out sites in same Jan-Aug period",
+    "spatiotemporal_holdout": "train Jan-Aug development sites; validate held-out sites Aug-Oct"
+  },
+  "features": "3- and 4-gas sets plus cyclic hour/month and lat/lon; gases either observed at target station or IDW from development sensors excluding target station",
+  "models": {
+    "linear": "LinearRegression + StandardScaler",
+    "ridge": "Ridge(alpha=1) + StandardScaler",
+    "random_forest": "100 trees, max_depth=12, min_samples_leaf=4, seed 42",
+    "gradient_boosting": "100 trees, depth 2, Huber, learning_rate .05, min_samples_leaf 8, seed 42"
+  },
+  "common_cases": "observed target, all four observed gases, all four spatially interpolated gases supported, direct PM nearest and IDW supported; same rows for every method",
+  "exclusion": "All eight heldout stations removed from model training and every spatial donor pool; development training gas-surface values leave their own station out.",
+  "time_convention": "RAMA HORA 1-24 retained; no date/timezone shift.",
+  "warning": "Exploratory only; no external validation claim."
+}

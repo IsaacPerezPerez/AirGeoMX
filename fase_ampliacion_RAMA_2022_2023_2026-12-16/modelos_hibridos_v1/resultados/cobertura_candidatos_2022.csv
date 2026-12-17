@@ -1,0 +1,55 @@
+﻿target,scope,method,target_observed_denominator,support_n,coverage_pct,stations,source_methods
+PM2.5,temporal_seen_station,gas4,13714,9714,70.83272568178504,9,
+PM2.5,temporal_seen_station,gas4_NO,13714,8892,64.83885080939186,8,
+PM2.5,temporal_seen_station,gas4_NOX,13714,8892,64.83885080939186,8,
+PM2.5,temporal_seen_station,gas4_weather,13714,5170,37.69870205629284,6,
+PM2.5,temporal_seen_station,gas4_other_particle,13714,6164,44.94676972436926,6,
+PM2.5,temporal_seen_station,idw_pm_direct_p2_k5,13714,13387,97.61557532448593,12,
+PM2.5,temporal_seen_station,hybrid_peer_IDW_weather_gas4,13714,13569,98.94268630596471,12,"{""gas4"": 13, ""gas4_other_particle"": 6164, ""gas4_weather"": 23, ""idw_pm_direct_p2_k5"": 7369}"
+PM2.5,temporal_seen_station,hybrid_IDW_peer_weather_gas4,13714,13569,98.94268630596471,12,"{""gas4"": 13, ""gas4_other_particle"": 146, ""gas4_weather"": 23, ""idw_pm_direct_p2_k5"": 13387}"
+PM2.5,temporal_seen_station,hybrid_weather_peer_IDW_gas4,13714,13569,98.94268630596471,12,"{""gas4"": 13, ""gas4_other_particle"": 2989, ""gas4_weather"": 5170, ""idw_pm_direct_p2_k5"": 5397}"
+PM2.5,spatial_same_period,gas4,12339,9385,76.05964826971392,3,
+PM2.5,spatial_same_period,gas4_NO,12339,4859,39.37920414944485,2,
+PM2.5,spatial_same_period,gas4_NOX,12339,4859,39.37920414944485,2,
+PM2.5,spatial_same_period,gas4_weather,12339,8076,65.45100899586676,3,
+PM2.5,spatial_same_period,gas4_other_particle,12339,6837,55.40967663505957,2,
+PM2.5,spatial_same_period,idw_pm_direct_p2_k5,12339,9197,74.53602398897803,2,
+PM2.5,spatial_same_period,hybrid_peer_IDW_weather_gas4,12339,11786,95.51827538698436,3,"{""gas4"": 541, ""gas4_other_particle"": 6837, ""gas4_weather"": 2007, ""idw_pm_direct_p2_k5"": 2401}"
+PM2.5,spatial_same_period,hybrid_IDW_peer_weather_gas4,12339,11786,95.51827538698436,3,"{""gas4"": 541, ""gas4_other_particle"": 41, ""gas4_weather"": 2007, ""idw_pm_direct_p2_k5"": 9197}"
+PM2.5,spatial_same_period,hybrid_weather_peer_IDW_gas4,12339,11786,95.51827538698436,3,"{""gas4"": 541, ""gas4_other_particle"": 768, ""gas4_weather"": 8076, ""idw_pm_direct_p2_k5"": 2401}"
+PM2.5,spatiotemporal_holdout,gas4,4656,3801,81.63659793814433,3,
+PM2.5,spatiotemporal_holdout,gas4_NO,4656,2672,57.38831615120275,2,
+PM2.5,spatiotemporal_holdout,gas4_NOX,4656,2672,57.38831615120275,2,
+PM2.5,spatiotemporal_holdout,gas4_weather,4656,3639,78.15721649484536,3,
+PM2.5,spatiotemporal_holdout,gas4_other_particle,4656,2330,50.04295532646048,2,
+PM2.5,spatiotemporal_holdout,idw_pm_direct_p2_k5,4656,3103,66.64518900343643,2,
+PM2.5,spatiotemporal_holdout,hybrid_peer_IDW_weather_gas4,4656,4607,98.94759450171821,3,"{""gas4"": 5, ""gas4_other_particle"": 2330, ""gas4_weather"": 1466, ""idw_pm_direct_p2_k5"": 806}"
+PM2.5,spatiotemporal_holdout,hybrid_IDW_peer_weather_gas4,4656,4607,98.94759450171821,3,"{""gas4"": 5, ""gas4_other_particle"": 33, ""gas4_weather"": 1466, ""idw_pm_direct_p2_k5"": 3103}"
+PM2.5,spatiotemporal_holdout,hybrid_weather_peer_IDW_gas4,4656,4607,98.94759450171821,3,"{""gas4"": 5, ""gas4_other_particle"": 157, ""gas4_weather"": 3639, ""idw_pm_direct_p2_k5"": 806}"
+PM10,temporal_seen_station,gas4,15274,10186,66.68849024486055,11,
+PM10,temporal_seen_station,gas4_NO,15274,10186,66.68849024486055,11,
+PM10,temporal_seen_station,gas4_NOX,15274,10186,66.68849024486055,11,
+PM10,temporal_seen_station,gas4_weather,15274,7197,47.11928767840775,9,
+PM10,temporal_seen_station,gas4_other_particle,15274,6164,40.35616079612413,6,
+PM10,temporal_seen_station,idw_pm_direct_p2_k5,15274,8470,55.453712190650776,9,
+PM10,temporal_seen_station,hybrid_peer_IDW_weather_gas4,15274,12412,81.26227576273406,13,"{""gas4_other_particle"": 6164, ""gas4_weather"": 3067, ""idw_pm_direct_p2_k5"": 3181}"
+PM10,temporal_seen_station,hybrid_IDW_peer_weather_gas4,15274,12412,81.26227576273406,13,"{""gas4_other_particle"": 875, ""gas4_weather"": 3067, ""idw_pm_direct_p2_k5"": 8470}"
+PM10,temporal_seen_station,hybrid_weather_peer_IDW_gas4,15274,12412,81.26227576273406,13,"{""gas4_other_particle"": 2989, ""gas4_weather"": 7197, ""idw_pm_direct_p2_k5"": 2226}"
+PM10,spatial_same_period,gas4,24812,19530,78.7119135901983,6,
+PM10,spatial_same_period,gas4_NO,24812,15004,60.47073996453329,5,
+PM10,spatial_same_period,gas4_NOX,24812,15004,60.47073996453329,5,
+PM10,spatial_same_period,gas4_weather,24812,8110,32.68579719490569,4,
+PM10,spatial_same_period,gas4_other_particle,24812,6837,27.55521521844269,2,
+PM10,spatial_same_period,idw_pm_direct_p2_k5,24812,17228,69.43414476866033,4,
+PM10,spatial_same_period,hybrid_peer_IDW_weather_gas4,24812,23042,92.8663549895212,6,"{""gas4"": 4288, ""gas4_other_particle"": 6837, ""gas4_weather"": 1491, ""idw_pm_direct_p2_k5"": 10426}"
+PM10,spatial_same_period,hybrid_IDW_peer_weather_gas4,24812,23042,92.8663549895212,6,"{""gas4"": 4288, ""gas4_other_particle"": 35, ""gas4_weather"": 1491, ""idw_pm_direct_p2_k5"": 17228}"
+PM10,spatial_same_period,hybrid_weather_peer_IDW_gas4,24812,23042,92.8663549895212,6,"{""gas4"": 4288, ""gas4_other_particle"": 768, ""gas4_weather"": 8110, ""idw_pm_direct_p2_k5"": 9876}"
+PM10,spatiotemporal_holdout,gas4,7764,6660,85.7805255023184,5,
+PM10,spatiotemporal_holdout,gas4_NO,7764,5531,71.23905203503348,4,
+PM10,spatiotemporal_holdout,gas4_NOX,7764,5531,71.23905203503348,4,
+PM10,spatiotemporal_holdout,gas4_weather,7764,3770,48.55744461617723,4,
+PM10,spatiotemporal_holdout,gas4_other_particle,7764,2330,30.010303967027305,2,
+PM10,spatiotemporal_holdout,idw_pm_direct_p2_k5,7764,4534,58.39773312725399,3,
+PM10,spatiotemporal_holdout,hybrid_peer_IDW_weather_gas4,7764,7528,96.96032972694488,5,"{""gas4"": 1430, ""gas4_other_particle"": 2330, ""gas4_weather"": 1515, ""idw_pm_direct_p2_k5"": 2253}"
+PM10,spatiotemporal_holdout,hybrid_IDW_peer_weather_gas4,7764,7528,96.96032972694488,5,"{""gas4"": 1430, ""gas4_other_particle"": 49, ""gas4_weather"": 1515, ""idw_pm_direct_p2_k5"": 4534}"
+PM10,spatiotemporal_holdout,hybrid_weather_peer_IDW_gas4,7764,7528,96.96032972694488,5,"{""gas4"": 1430, ""gas4_other_particle"": 157, ""gas4_weather"": 3770, ""idw_pm_direct_p2_k5"": 2171}"

@@ -1,0 +1,20 @@
+[
+  {
+    "target": "PM2.5",
+    "selection_scope": "temporal_seen_station 2022 only",
+    "selected_policy": "peer_IDW_weather_gas4",
+    "validation_mae": 4.312224401671393,
+    "validation_rmse": 5.774446544020949,
+    "validation_n": 13569,
+    "external_2023_used_for_selection": false
+  },
+  {
+    "target": "PM10",
+    "selection_scope": "temporal_seen_station 2022 only",
+    "selected_policy": "IDW_peer_weather_gas4",
+    "validation_mae": 8.375189749187996,
+    "validation_rmse": 11.434139990239368,
+    "validation_n": 12412,
+    "external_2023_used_for_selection": false
+  }
+]

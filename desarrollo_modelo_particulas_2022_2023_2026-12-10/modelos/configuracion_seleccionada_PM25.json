@@ -1,0 +1,58 @@
+{
+  "experiment_id": "rama_pm25_pm10_2022_validation_2023_external",
+  "target": "PM2.5",
+  "target_column": "PM25_ug_m3",
+  "target_unit": "ug/m3",
+  "selected_model": "linear",
+  "selected_feature_set": "C_gases_time_space_station",
+  "selected_features": {
+    "numeric": [
+      "O3_ppm",
+      "CO_ppm",
+      "NO2_ppm",
+      "SO2_ppm",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "lat",
+      "lon"
+    ],
+    "categorical": [
+      "station_code"
+    ]
+  },
+  "model_parameters": {
+    "scaler": "StandardScaler on numeric columns",
+    "regressor": "LinearRegression"
+  },
+  "selection_source": "2022 validation; no use of prior 2022 test or 2023 labels",
+  "validation_metrics": {
+    "n": 9714.0,
+    "mae": 4.773930771662593,
+    "rmse": 6.232578426712054,
+    "r2": 0.4990314092953285,
+    "bias_estimate_minus_observed": 0.9956133701658683
+  },
+  "final_refit_dates": [
+    "2022-01-01",
+    "2022-10-19"
+  ],
+  "final_refit_rows": 60131,
+  "final_refit_station_count": 13,
+  "baseline_fit_rows_2022_training_only": 46616,
+  "baseline_history": "station+source HORA median; fallback station median, then global HORA median, then global median; fitted on training block only.",
+  "high_concentration_threshold_train_p90_ug_m3": 35.0,
+  "cyclic_feature_definition": {
+    "hour_source_labels": "RAMA HORA 1-24, preserved unchanged. The workbook specification provides labels but does not state interval boundaries.",
+    "hour_formula": "hour_sin=sin(2*pi*(HORA-1)/24), hour_cos=cos(2*pi*(HORA-1)/24); treats labels as 24 ordered source slots, no date/timezone shift.",
+    "month_formula": "month_sin=sin(2*pi*(month-1)/12), month_cos=cos(2*pi*(month-1)/12)."
+  },
+  "common_case_rule": "For each target, include only rows with the target and all four gases present, within trusted in-scope RAMA stations; every model/configuration and its two baselines are scored on the same rows.",
+  "preselection_file_sha256": "27ec6d200db43283942a11c0318a1a21612f268e3102c1f2c8831055007a322e",
+  "training_data_sha256": "bfd803df762f71fdb4be7f24b76a6a76791d608641c493a82c4f23fb5e8e1d59",
+  "external_2023_sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779",
+  "artifact": "modelo_seleccionado_PM25_2022_2023.joblib",
+  "prediction_scope": "Same-hour RAMA-only estimate; not a future forecast.",
+  "imputation": "None; exact-hour cases with target and four gases complete."
+}

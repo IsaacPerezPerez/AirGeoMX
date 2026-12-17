@@ -1,0 +1,39 @@
+{
+  "evaluation_date": "2026-12-10",
+  "external_source_sha256": "42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779",
+  "frozen_external_cohort_sha256_by_target": {
+    "PM2.5": "251ea91c201dcf6fe50fd152725b93d49ac40ed17636a6b8017e7417b91314e1",
+    "PM10": "4f9e3c34dcfb04e0a2fc278e8b43ba5f42c68b5629bde68ca1662cee7c55dedb"
+  },
+  "frozen_preselection_sha256": "27ec6d200db43283942a11c0318a1a21612f268e3102c1f2c8831055007a322e",
+  "selection_file_sha256": "2ddcd67c0dcfd1a225738cfc2882dd46a3a047bafff9d6954e80273c6a61e08d",
+  "model_artifacts_sha256": {
+    "modelo_seleccionado_PM25_2022_2023.joblib": "f0c9caf5f7f7073c873aad51c5434d3c483dbe3864a9d4511adb9a3797608bd1",
+    "ablacion_PM25_linear_A_gases.joblib": "868946798fb519c9c4d772e40f403a873aac4a5d6d3cb00b29b541ebbc382192",
+    "ablacion_PM25_linear_B_time_space_station.joblib": "d00b41b5adc5364823f636e51734d230a9483725bcd561a7ec001ed4600a67cb",
+    "ablacion_PM25_linear_C_gases_time_space_station.joblib": "ed819c8eccb3292da481546f50a4ae22f6b0d51402f7e87f87f7ad6985e284e8",
+    "modelo_seleccionado_PM10_2022_2023.joblib": "091d947a48088cfe7d43fff410a31f05f6cd248523019cb8cc2f557f844928f6",
+    "ablacion_PM10_linear_A_gases.joblib": "0ff6ba1aa06cdb7bf70038d7b049601c82bde6f5f1a493958e67fd4743f083bb",
+    "ablacion_PM10_linear_B_time_space_station.joblib": "ac534c7f3712668fe28c124ddb4be2929a3cca4041483592b35c3db3026131e3",
+    "ablacion_PM10_linear_C_gases_time_space_station.joblib": "61b5e7278352a2e665ea9ec78d0ee24c480b7f923f1a45fec6026b7672978df8"
+  },
+  "selected_model_artifacts": {
+    "PM2.5": "modelo_seleccionado_PM25_2022_2023.joblib",
+    "PM10": "modelo_seleccionado_PM10_2022_2023.joblib"
+  },
+  "external_values_used_for_model_or_feature_selection": false,
+  "external_values_used_to_refit_or_modify_models": false,
+  "2022_prior_test_used": false,
+  "external_metrics_file": "metricas_externas_2023_globales.csv",
+  "predictions_file_sha256": "279ceffe2a47b2dfa935ad91ce070c52799c87a2cbec06bef03c9275c5a745a4",
+  "row_count_by_target": {
+    "PM2.5": 72506,
+    "PM10": 93555
+  },
+  "external_station_support_file_sha256": "2b7abd25959ea74bcf9cd638bf4163b1543c16f3f85a04d3de502c327eb60b66",
+  "negative_prediction_review": {
+    "summary_file": "resumen_estimaciones_negativas_externas_2023.csv",
+    "rows_file": "estimaciones_negativas_externas_2023.csv",
+    "rows_sha256": "38ea0c9820b80dacbea330747e8b24add9a66dd3945009efc7c0a25ab6ce28f9"
+  }
+}

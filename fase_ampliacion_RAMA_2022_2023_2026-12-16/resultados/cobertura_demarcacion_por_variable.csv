@@ -1,0 +1,433 @@
+﻿year,parameter,cvegeo,demarcation,stations_with_any_data,interpretation
+2022,O3,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9012,Tlalpan,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,O3,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,CO,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO2,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9007,Iztapalapa,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,SO2,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9014,Benito Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NO,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9014,Benito Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,NOX,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15002,Acolman,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15013,Atizapán de Zaragoza,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15025,Chalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15121,Cuautitlán Izcalli,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15057,Naucalpan de Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9006,Iztacalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,9011,Tláhuac,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15109,Tultitlán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM25,15020,Coacalco de Berriozábal,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9012,Tlalpan,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9003,Coyoacán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9004,Cuajimalpa de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15099,Texcoco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9007,Iztapalapa,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PM10,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15002,Acolman,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9012,Tlalpan,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15013,Atizapán de Zaragoza,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9003,Coyoacán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15025,Chalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15121,Cuautitlán Izcalli,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15057,Naucalpan de Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15058,Nezahualcóyotl,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9015,Cuauhtémoc,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9006,Iztacalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15099,Texcoco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9007,Iztapalapa,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,9011,Tláhuac,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15109,Tultitlán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2022,PMCO,15020,Coacalco de Berriozábal,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9012,Tlalpan,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15033,Ecatepec de Morelos,3,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,O3,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,CO,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO2,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15104,Tlalnepantla de Baz,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,SO2,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9014,Benito Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NO,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9014,Benito Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9005,Gustavo A. Madero,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15033,Ecatepec de Morelos,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9016,Miguel Hidalgo,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,NOX,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15002,Acolman,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9012,Tlalpan,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15013,Atizapán de Zaragoza,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9003,Coyoacán,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15025,Chalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9004,Cuajimalpa de Morelos,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15121,Cuautitlán Izcalli,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15057,Naucalpan de Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15058,Nezahualcóyotl,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9006,Iztacalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15099,Texcoco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9007,Iztapalapa,2,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,9011,Tláhuac,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15109,Tultitlán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM25,15020,Coacalco de Berriozábal,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15002,Acolman,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15013,Atizapán de Zaragoza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9003,Coyoacán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15025,Chalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9004,Cuajimalpa de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15121,Cuautitlán Izcalli,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15057,Naucalpan de Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15058,Nezahualcóyotl,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9006,Iztacalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15099,Texcoco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9007,Iztapalapa,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,9011,Tláhuac,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15109,Tultitlán,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PM10,15020,Coacalco de Berriozábal,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15002,Acolman,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9012,Tlalpan,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15013,Atizapán de Zaragoza,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9014,Benito Juárez,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9002,Azcapotzalco,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9003,Coyoacán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15025,Chalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9004,Cuajimalpa de Morelos,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15121,Cuautitlán Izcalli,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15057,Naucalpan de Juárez,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15058,Nezahualcóyotl,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9005,Gustavo A. Madero,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9015,Cuauhtémoc,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9006,Iztacalco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15033,Ecatepec de Morelos,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15104,Tlalnepantla de Baz,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9017,Venustiano Carranza,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9016,Miguel Hidalgo,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15099,Texcoco,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9010,Álvaro Obregón,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9007,Iztapalapa,1,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,9011,Tláhuac,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15109,Tultitlán,0,estaciones ubicadas; sin asignar concentración a toda la demarcación
+2023,PMCO,15020,Coacalco de Berriozábal,0,estaciones ubicadas; sin asignar concentración a toda la demarcación

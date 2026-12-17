@@ -1,0 +1,7 @@
+﻿target,evaluation_scope,candidate_target_observed_rows,spatially_supported_rows,coverage_pct,sites_with_target,sites_inside_support
+PM2.5,temporal_seen_station,13714,13714,100.0,12,12
+PM2.5,spatial_same_period,12339,9239,74.87640813680201,3,2
+PM2.5,spatiotemporal_holdout,4656,3149,67.63316151202748,3,2
+PM10,temporal_seen_station,15274,9723,63.65719523373052,13,9
+PM10,spatial_same_period,24812,17496,70.51426729002095,6,4
+PM10,spatiotemporal_holdout,7764,4668,60.123647604327665,5,3

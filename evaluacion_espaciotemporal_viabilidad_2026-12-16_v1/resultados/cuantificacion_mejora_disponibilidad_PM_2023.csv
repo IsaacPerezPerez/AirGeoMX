@@ -1,0 +1,3 @@
+﻿target,direct_observed_records,annual_station_hour_slots,direct_observed_pct,missing_slots,gapfill_support_four_local_gases,gapfill_support_four_local_gases_pct_of_missing,spatial_idw_support_from_development_network,spatial_idw_pct_of_missing,union_support_any_method,warning
+PM2.5,103244,280320,36.830764840182646,177076,83657,47.243556439043125,107042,60.449750389663194,147187,"availability only; values are not emitted, scored, or treated as observations"
+PM10,118695,280320,42.34267979452055,161625,62608,38.736581593194124,120387,74.48538283062645,132874,"availability only; values are not emitted, scored, or treated as observations"

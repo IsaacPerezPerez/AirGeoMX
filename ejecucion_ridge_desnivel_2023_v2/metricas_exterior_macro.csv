@@ -1,4 +1,0 @@
-﻿clase,agregacion,modelo,estaciones,n_total,MAE_ppm,RMSE_ppm,sesgo_ppm,diferencia_MAE_Ridge_menos_IDW_ppm,truncados_Ridge
-exterior,igual_por_estacion_evaluable,NN,32,122013,0.007130606709412507,0.009878330682902071,-0.0004980209994693654,,0
-exterior,igual_por_estacion_evaluable,IDW_p2,32,122013,0.005996816511288072,0.008288017787508798,-0.0007249303654185207,,0
-exterior,igual_por_estacion_evaluable,Ridge,32,122013,0.006141990215380546,0.008405518781271354,0.0008613159144843872,0.00014517370409247645,0

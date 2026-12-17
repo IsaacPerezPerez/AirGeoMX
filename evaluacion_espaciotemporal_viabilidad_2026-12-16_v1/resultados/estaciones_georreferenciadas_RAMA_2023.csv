@@ -1,0 +1,33 @@
+﻿station_code,station_name,municipality_source,state_source,lat,lon,cvegeo,demarcation
+ACO,Acolman,Acolman,México,19.635555555556,-98.911944444444,15002,Acolman
+AJM,Ajusco Medio,Tlalpan,Ciudad de México,19.272222222222,-99.207777777778,09012,Tlalpan
+AJU,Ajusco,Tlalpan,Ciudad de Mexico,19.154563,-99.162051,09012,Tlalpan
+ATI,Atizapan,Atizapan,Mexico,19.57696,-99.25415,15013,Atizapán de Zaragoza
+BJU,Benito Juárez,Benito Juárez,Ciudad de México,19.371666666667,-99.159166666667,09014,Benito Juárez
+CAM,Camarones,Azcapotzalco,Ciudad de México,19.468611111111,-99.17,09002,Azcapotzalco
+CCA,Centro de Ciencias de la Atmósfera,Coyoacán,Ciudad de México,19.326388888889,-99.176111111111,09003,Coyoacán
+CHO,Chalco,Chalco,México,19.267222222222,-98.886111111111,15025,Chalco
+CUA,Cuajimalpa,Cuajimalpa de Morelos,Ciudad de México,19.365555555556,-99.291944444444,09004,Cuajimalpa de Morelos
+CUT,Cuautitlán,Tepotzotlán,México,19.646666666667,-99.210277777778,15121,Cuautitlán Izcalli
+FAC,FES Acatlán,Naucalpan de Juárez,México,19.4825,-99.243611111111,15057,Naucalpan de Juárez
+FAR,FES Aragón,Nezahualcóyotl,México,19.473691944444,-99.046175833333,15058,Nezahualcóyotl
+GAM,Gustavo A. Madero,Gustavo A. Madero,Ciudad de México,19.482777777778,-99.094722222222,09005,Gustavo A. Madero
+HGM,Hospital General de México,Cuauhtémoc,Ciudad de México,19.411666666667,-99.152222222222,09015,Cuauhtémoc
+IZT,Iztacalco,Iztacalco,Ciudad de México,19.384444444444,-99.117777777778,09006,Iztacalco
+LLA,Los Laureles,Ecatepec de Morelos,México,19.578888888889,-99.039722222222,15033,Ecatepec de Morelos
+LPR,La Presa,Tlalnepantla de Baz,México,19.535,-99.117777777778,15104,Tlalnepantla de Baz
+MER,Merced,Venustiano Carranza,Ciudad de México,19.424722222222,-99.119722222222,09017,Venustiano Carranza
+MGH,Miguel Hidalgo,Miguel Hidalgo,Ciudad de México,19.404,-99.202722222222,09016,Miguel Hidalgo
+MON,Montecillo,Texcoco,Mexico,19.4634,-98.904819,15099,Texcoco
+NEZ,Nezahualcóyotl,Nezahualcóyotl,México,19.393888888889,-99.028333333333,15058,Nezahualcóyotl
+PED,Pedregal,Álvaro Obregón,Ciudad de México,19.325277777778,-99.204166666667,09010,Álvaro Obregón
+SAC,Santiago Acahualtepec,Iztapalapa,Ciudad de México,19.34561,-99.009380833333,09007,Iztapalapa
+SAG,San Agustín,Ecatepec de Morelos,México,19.533055555556,-99.030555555556,15033,Ecatepec de Morelos
+SFE,Santa Fe,Cuajimalpa de Morelos,Ciudad de México,19.3575,-99.263055555556,09004,Cuajimalpa de Morelos
+TAH,Tlahuac,Tláhuac,Ciudad de México,19.246666666667,-99.010833333333,09011,Tláhuac
+TLA,Tlalnepantla,Tlalnepantla de Baz,México,19.529166666667,-99.204722222222,15104,Tlalnepantla de Baz
+TLI,Tultitlán,Tultitlán,México,19.602777777778,-99.177222222222,15109,Tultitlán
+UAX,UAM Xochimilco,Coyoacán,Ciudad de México,19.304444444444,-99.103888888889,09003,Coyoacán
+UIZ,UAM Iztapalapa,Iztapalapa,Ciudad de México,19.360833333333,-99.073888888889,09007,Iztapalapa
+VIF,Villa de las Flores,Coacalco de Berriozabal,Mexico,19.6575,-99.096666666667,15020,Coacalco de Berriozábal
+XAL,Xalostoc,Ecatepec de Morelos,México,19.526111111111,-99.0825,15033,Ecatepec de Morelos

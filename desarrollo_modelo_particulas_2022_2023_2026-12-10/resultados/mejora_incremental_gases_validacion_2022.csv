@@ -1,0 +1,3 @@
+﻿target,model_family_selected_by_2022_validation,mae_A_gases,mae_B_time_space_station,mae_C_gases_time_space_station,rmse_A_gases,rmse_B_time_space_station,rmse_C_gases_time_space_station,mae_improvement_C_vs_B_positive_is_better,mae_relative_improvement_C_vs_B,rmse_improvement_C_vs_B_positive_is_better,rmse_relative_improvement_C_vs_B
+PM10,linear,14.409417,11.696905,10.296571,16.802046,15.541921,13.150983,1.400334,0.11971834,2.3909378,0.15383799
+PM2.5,linear,5.9632646,6.4385378,4.7739308,7.3272746,8.4472134,6.2325784,1.6646071,0.25853806,2.214635,0.26217344
