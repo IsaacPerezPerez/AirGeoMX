@@ -1,27 +1,27 @@
-# Datos, modelos y reproducción de v8
+# Paquete de ejecución, activos y atribución
 
-## Paquete funcional separado
+## Descargar y ejecutar
 
-Solicite a los autores el archivo **AirGeoMX_Entrega_Final_v8.zip** de la entrega académica. Compruebe su SHA-256:
+La aplicación lista para uso está en el [release AirGeoMX v8](https://github.com/IsaacPerezPerez/AirGeoMX/releases/tag/v8). Descargue `AirGeoMX_v8_ejecucion_ligera.zip`, extraiga y siga `README_EJECUCION.md` dentro del archivo. No se requiere el ZIP académico completo ni copiar archivos de otra computadora.
 
-`399820ddcd9de0e4566f34f68facac67fc6f8de3f43dd864b0431b39e53c8284`
+El release adjunta `AirGeoMX_v8_ejecucion_ligera.zip.sha256`; el manifiesto incluido contiene el tamaño y SHA-256 de cada archivo. Python 3.11.9 e Internet se necesitan para instalar las dependencias fijadas en `app_zmvm_anual/requirements.txt`. Los datos y modelos se cargan desde la extracción local.
 
-Desde la raíz del clon ejecute `python tools/incorporar_paquete_v8.py RUTA_AL_ZIP`. Este comando usa la biblioteca estándar: verifica el ZIP y cada activo omitido antes de extraerlo, conserva las rutas relativas y rechaza archivos locales distintos. No descarga información, instala dependencias ni reentrena modelos. Los archivos científicos y la interfaz publicados se conservan intactos.
+## Activos requeridos por la aplicación
 
-Los activos incluyen la tabla RAMA preparada, el índice SQLite de O₃, modelos congelados `.joblib`, predicciones históricas voluminosas, geometría, muestras auxiliares y tablas requeridas. Se enumeran con tamaño y hash en `PROCEDENCIA_V8.json`. Se excluyen de Git mediante `.gitignore`. El wheelhouse y los respaldos no se importan; para instalación offline use la extracción completa del ZIP y su lanzador.
+- **Explorador y análisis:** aplicación web, base SQLite de O₃, serie RAMA 2023 preparada con las seis variables, catálogo/ubicación de estaciones y geometría de las 84 demarcaciones.
+- **Evaluación:** modelos congelados de partículas, política híbrida, indicadores de validación y evaluación externa, configuración de niveles históricos y cuatro gráficas de resultados.
+- **Cobertura y metodología:** métricas y disponibilidad O₃, tabla de soporte geográfico por punto y mes, tabla de estaciones y datos RAMA/SINAICA auxiliares que se muestran como antecedentes.
 
-Los modelos se cargan únicamente desde la entrega conocida y validada. Las configuraciones, políticas y métricas ligeras se incluyen en GitHub. No debe intentarse sustituir un modelo ni regenerar resultados para iniciar el programa.
+El paquete omite las predicciones históricas extensas, paneles completos de entrenamiento/validación, ZIP de bases originales, respaldos, wheelhouse y entornos virtuales. Estos materiales no son necesarios para abrir las secciones o consultar sus resultados guardados. El release conserva los datos preparados y las salidas científicas que consume la interfaz; no reentrena ni recalcula modelos al iniciar.
 
-## Fuentes oficiales
+## Fuentes y licencias
 
-- SEDEMA / SIMAT: [RAMA](https://aire.cdmx.gob.mx/rama.php), [23RAMA.zip](https://aire.cdmx.gob.mx/descargas/Opendata/Bases_publicas/RAMA/23RAMA.zip), [especificación RAMA](https://aire.cdmx.gob.mx/descargas/datos/excel/RAMAxls.pdf).
-- Portal de Datos Abiertos CDMX: [ficha RAMA y licencia CC BY 4.0-ESP](https://www.datos.cdmx.gob.mx/es/dataset/red-automatica-de-monitoreo-atmosferico). Atribución: Secretaría del Medio Ambiente de la Ciudad de México, SIMAT, Red Automática de Monitoreo Atmosférico, registros horarios de 2023. La tabla preparada de esta entrega tiene SHA-256 `42d9ee3048ea70c327421cffe67e000ab8663ca87bffba709876d87f235e6779`. Las fuentes pueden cambiar retroactivamente; una descarga actual no garantiza el mismo hash.
-- SINAICA / INECC y cartografía atribuida a INEGI: antecedentes auxiliares documentados en el informe y en las configuraciones. Sus archivos originales no se publican aquí; no se presupone autorización universal de redistribución.
+- RAMA 2023: [Portal de Datos Abiertos CDMX](https://www.datos.cdmx.gob.mx/es/dataset/red-automatica-de-monitoreo-atmosferico), licencia CC BY 4.0-ESP; registros publicados por SEDEMA/SIMAT.
+- Muestras auxiliares SINAICA: [INECC](https://sinaica.inecc.gob.mx/data.php?tipo=V) y conjunto oficial de concentraciones validadas [datos.gob.mx](https://www.datos.gob.mx/dataset/concentraciones_validadas_calidad_aire_entidad_federativa), Creative Commons Attribution 4.0.
+- Cartografía: [Términos de Libre Uso del INEGI](https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf), con crédito y fuente de extracción.
 
-Para reproducir exactamente v8 se requieren los archivos congelados del paquete. Los scripts científicos utilizan los insumos de sus respectivas fases, documentados en los manifiestos; cualquier entrada histórica adicional debe solicitarse a los autores. La ejecución de la aplicación no requiere entrenar modelos ni reconstruir la cadena experimental.
+El archivo `ATRIBUCIONES_Y_LICENCIAS.md` del release detalla la atribución aplicable. Las fuentes oficiales pueden actualizarse; los hashes del paquete fijan exactamente los activos incluidos en v8.
 
-## Ejecución y pruebas conservadas
+## Reproducción científica
 
-Instale las versiones de `app_zmvm_anual/requirements.txt` en Python 3.11.9 y ejecute `server.py --port 8766` desde esa carpeta. El servidor lee los datos y valida los hashes de los modelos. Las cuatro secciones son Explorador de calidad del aire, Análisis de contaminantes, Evaluación de modelos, y Cobertura y metodología.
-
-La aprobación previa de v8 incluyó 31 pruebas, instalación limpia sin red y comparación de mapa/API. Las pruebas de auditoría que recomputan métricas requieren las predicciones históricas incluidas en los activos locales. La verificación funcional citada no acredita una revisión visual en navegador.
+El release es para ejecutar y consultar. Para reproducir los experimentos completos se requieren los datos y predicciones históricos excluidos del paquete ligero. Las rutas, scripts, configuraciones y resultados científicos conservados en el repositorio documentan esa reproducción por separado.

@@ -8,35 +8,31 @@ Proyecto Integrador de la **Licenciatura en Ingeniería de Datos e Inteligencia 
 
 **Integrantes:** Isaac Pérez Pérez y Luis Arturo Hernández Guevara.
 
-## Instalación
+## Instalación y ejecución
 
-Se requiere **Python 3.11.9** y las versiones fijadas en `app_zmvm_anual/requirements.txt`.
+Descargue y extraiga el [paquete ligero AirGeoMX v8](https://github.com/IsaacPerezPerez/AirGeoMX/releases/download/v8/AirGeoMX_v8_ejecucion_ligera.zip). Incluye la aplicación, los datos de consulta, los modelos congelados y los resultados que alimentan las cuatro secciones. No hace falta solicitar ni incorporar otro paquete. Verifique el archivo con [su SHA-256](https://github.com/IsaacPerezPerez/AirGeoMX/releases/download/v8/AirGeoMX_v8_ejecucion_ligera.zip.sha256).
 
-1. Clone el repositorio y solicite a los autores el paquete `AirGeoMX_Entrega_Final_v8.zip`, que contiene los datos, modelos y cartografía necesarios.
-2. Incorpore los archivos locales del paquete:
+Se requiere **Python 3.11.9** e Internet para instalar las dependencias la primera vez. Desde la carpeta `AirGeoMX_v8_ejecucion_ligera`, ejecute:
 
-   ```powershell
-   python tools/incorporar_paquete_v8.py "RUTA/AL/AirGeoMX_Entrega_Final_v8.zip"
-   ```
-
-3. Instale las dependencias e inicie:
-
-   ```powershell
-   cd app_zmvm_anual
-   py -3.11 -m venv .venv
-   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-   .\.venv\Scripts\python.exe -B server.py --port 8766
-   ```
-
-Abra **http://127.0.0.1:8766/**. La aplicación completa requiere los activos del paquete v8. Para instalar sin conexión, extraiga el ZIP y ejecute `app_zmvm_anual/iniciar_windows.bat`, que utiliza las dependencias locales incluidas. Consulte [datos, modelos y ejecución](docs/DATOS_Y_EJECUCION.md).
-
-El paquete se identifica por SHA-256 `399820ddcd9de0e4566f34f68facac67fc6f8de3f43dd864b0431b39e53c8284`. El importador verifica su integridad antes de incorporar los activos.
-
-La suite de v8 contiene 31 pruebas verificadas también en instalación limpia. Con los datos completos puede ejecutarse desde la raíz:
+**Windows (PowerShell):**
 
 ```powershell
-python -m unittest discover -s app_zmvm_anual -p "test_*.py" -v
+py -3.11 -m venv app_zmvm_anual\.venv
+app_zmvm_anual\.venv\Scripts\python.exe -m pip install -r app_zmvm_anual\requirements.txt
+app_zmvm_anual\.venv\Scripts\python.exe -B app_zmvm_anual\server.py --port 8766
 ```
+
+**Linux:**
+
+```bash
+python3.11 -m venv app_zmvm_anual/.venv
+app_zmvm_anual/.venv/bin/python -m pip install -r app_zmvm_anual/requirements.txt
+app_zmvm_anual/.venv/bin/python -B app_zmvm_anual/server.py --port 8766
+```
+
+Abra **http://127.0.0.1:8766/**. Tras instalar las dependencias, la aplicación opera con los activos incluidos; no descarga datos ni modelos al iniciar. Para detenerla, use Ctrl+C.
+
+La suite conservada en el repositorio contiene las 31 pruebas aprobadas para v8. Puede ejecutarse desde la raíz del código fuente con `python -m unittest discover -s app_zmvm_anual -p "test_*.py" -v`; el ZIP de ejecución no incluye las pruebas ni las predicciones históricas extensas.
 
 ## Metodología
 
@@ -83,10 +79,10 @@ Los umbrales se conservan en la [configuración de niveles](app_zmvm_anual/confi
 ## Fuentes
 
 - **SEDEMA / SIMAT, Gobierno de la Ciudad de México:** [RAMA y licencia CC BY 4.0-ESP](https://www.datos.cdmx.gob.mx/es/dataset/red-automatica-de-monitoreo-atmosferico), [archivo anual 2023](https://aire.cdmx.gob.mx/descargas/Opendata/Bases_publicas/RAMA/23RAMA.zip).
-- **SINAICA / INECC:** muestras auxiliares conservadas como antecedentes, separadas de RAMA.
-- **INEGI:** cartografía de referencia documentada en el proyecto.
+- **SINAICA / INECC:** muestras auxiliares de 1–7 de julio de 2023, separadas de RAMA. El conjunto de concentraciones validadas del INECC se publica con licencia Creative Commons Attribution 4.0 en [datos.gob.mx](https://www.datos.gob.mx/dataset/concentraciones_validadas_calidad_aire_entidad_federativa).
+- **INEGI:** cartografía de referencia sujeta a los [Términos de Libre Uso](https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf), con atribución.
 
-Las condiciones de uso se revisan por fuente. Los datos masivos, modelos serializados y cartografía auxiliar se entregan por separado; las condiciones particulares de redistribución de las bases auxiliares no están verificadas. Los detalles de adquisición y atribución están en [datos, modelos y ejecución](docs/DATOS_Y_EJECUCION.md).
+El paquete ligero de ejecución incluye los activos redistribuibles con sus atribuciones. Las fuentes pueden cambiar posteriormente; el manifiesto del ZIP conserva hashes reproducibles de esta entrega. Consulte [datos, modelos y ejecución](docs/DATOS_Y_EJECUCION.md).
 
 ## Alcance
 
